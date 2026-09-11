@@ -1,0 +1,853 @@
+<title>Force-Time Playbook</title>
+<style>
+  :root {
+    color-scheme: light;
+    --page: #f9f9f7;
+    --surface: #fcfcfb;
+    --surface-2: #f2f4f7;
+    --text-primary: #0b0b0b;
+    --text-secondary: #52514e;
+    --muted: #898781;
+    --border: rgba(11,11,11,0.10);
+    --border-strong: rgba(11,11,11,0.18);
+    --gridline: #e1e0d9;
+    --baseline: #c3c2b7;
+
+    --blue: #2a78d6;
+    --orange: #eb6834;
+    --aqua: #1baf7a;
+    --yellow: #eda100;
+    --magenta: #e87ba4;
+    --violet: #4a3aa7;
+    --red: #e34948;
+
+    --blue-tint: rgba(42,120,214,0.10);
+    --orange-tint: rgba(235,104,52,0.10);
+    --aqua-tint: rgba(27,175,122,0.10);
+    --yellow-tint: rgba(237,161,0,0.12);
+    --violet-tint: rgba(74,58,167,0.10);
+
+    --good: #0ca30c;
+    --warning: #fab219;
+    --serious: #ec835a;
+    --critical: #d03b3b;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      color-scheme: dark;
+      --page: #0d0d0d;
+      --surface: #1a1a19;
+      --surface-2: #15181d;
+      --text-primary: #ffffff;
+      --text-secondary: #c3c2b7;
+      --muted: #918f89;
+      --border: rgba(255,255,255,0.10);
+      --border-strong: rgba(255,255,255,0.20);
+      --gridline: #2c2c2a;
+      --baseline: #383835;
+
+      --blue: #3987e5;
+      --orange: #d95926;
+      --aqua: #199e70;
+      --yellow: #c98500;
+      --magenta: #d55181;
+      --violet: #9085e9;
+      --red: #e66767;
+
+      --blue-tint: rgba(57,135,229,0.16);
+      --orange-tint: rgba(217,89,38,0.16);
+      --aqua-tint: rgba(25,158,112,0.16);
+      --yellow-tint: rgba(201,133,0,0.18);
+      --violet-tint: rgba(144,133,233,0.16);
+    }
+  }
+  :root[data-theme="dark"] {
+    color-scheme: dark;
+    --page: #0d0d0d;
+    --surface: #1a1a19;
+    --surface-2: #15181d;
+    --text-primary: #ffffff;
+    --text-secondary: #c3c2b7;
+    --muted: #918f89;
+    --border: rgba(255,255,255,0.10);
+    --border-strong: rgba(255,255,255,0.20);
+    --gridline: #2c2c2a;
+    --baseline: #383835;
+
+    --blue: #3987e5;
+    --orange: #d95926;
+    --aqua: #199e70;
+    --yellow: #c98500;
+    --magenta: #d55181;
+    --violet: #9085e9;
+    --red: #e66767;
+
+    --blue-tint: rgba(57,135,229,0.16);
+    --orange-tint: rgba(217,89,38,0.16);
+    --aqua-tint: rgba(25,158,112,0.16);
+    --yellow-tint: rgba(201,133,0,0.18);
+    --violet-tint: rgba(144,133,233,0.16);
+  }
+
+  * { box-sizing: border-box; }
+  body {
+    background: var(--page);
+    color: var(--text-primary);
+    font-family: "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+    line-height: 1.55;
+  }
+  .wrap {
+    max-width: 980px;
+    margin: 0 auto;
+    padding-inline: 24px;
+  }
+  h1, h2, h3, h4 { text-wrap: balance; font-family: "Big Shoulders Display", "IBM Plex Sans", sans-serif; font-weight: 700; letter-spacing: 0.01em; margin: 0; }
+  .mono, .fig, code { font-family: "IBM Plex Mono", ui-monospace, monospace; }
+  a { color: var(--blue); }
+  p { max-width: 66ch; color: var(--text-secondary); }
+  .eyebrow {
+    font-family: "IBM Plex Mono", monospace;
+    text-transform: uppercase;
+    letter-spacing: 0.14em;
+    font-size: 0.72rem;
+    color: var(--muted);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .eyebrow::before {
+    content: "";
+    width: 18px;
+    height: 2px;
+    background: var(--accent, var(--blue));
+    display: inline-block;
+  }
+
+  /* ---------- nav ---------- */
+  nav.topnav {
+    position: sticky;
+    top: 0;
+    z-index: 50;
+    background: color-mix(in srgb, var(--page) 88%, transparent);
+    backdrop-filter: blur(8px);
+    border-bottom: 1px solid var(--border);
+  }
+  .topnav .wrap {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding-block: 12px;
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+  .topnav .wrap::-webkit-scrollbar { display: none; }
+  .brand {
+    font-family: "Big Shoulders Display", sans-serif;
+    font-weight: 700;
+    font-size: 1.05rem;
+    white-space: nowrap;
+    flex-shrink: 0;
+  }
+  .navlinks { display: flex; gap: 18px; white-space: nowrap; }
+  .navlinks a {
+    color: var(--text-secondary);
+    text-decoration: none;
+    font-size: 0.85rem;
+    font-weight: 500;
+    padding-block: 4px;
+    border-bottom: 2px solid transparent;
+  }
+  .navlinks a:hover { color: var(--text-primary); border-bottom-color: var(--blue); }
+
+  /* ---------- hero ---------- */
+  header.hero { padding-block: 56px 40px; border-bottom: 1px solid var(--border); }
+  header.hero h1 {
+    font-size: clamp(2.3rem, 5.4vw, 3.6rem);
+    line-height: 0.98;
+    margin-top: 10px;
+  }
+  header.hero .dek { margin-top: 16px; font-size: 1.05rem; max-width: 58ch; }
+
+  /* ---------- sections ---------- */
+  section { padding-block: 52px; border-bottom: 1px solid var(--border); }
+  section:last-of-type { border-bottom: none; }
+  .section-head { margin-bottom: 28px; }
+  .section-head h2 { font-size: clamp(1.6rem, 3vw, 2.1rem); margin-top: 8px; }
+  .section-head p { margin-top: 10px; }
+
+  /* ---------- curve diagram ---------- */
+  .curve-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 22px 22px 8px;
+  }
+  .curve-toolbar { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 12px; margin-bottom: 6px; }
+  .readout {
+    font-family: "IBM Plex Mono", monospace;
+    font-size: 0.82rem;
+    color: var(--text-secondary);
+    min-height: 1.4em;
+  }
+  .readout b { color: var(--text-primary); }
+  button.play-btn {
+    font-family: "IBM Plex Mono", monospace;
+    font-size: 0.78rem;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    background: var(--blue);
+    color: white;
+    border: none;
+    border-radius: 999px;
+    padding: 9px 18px;
+    cursor: pointer;
+  }
+  button.play-btn:disabled { opacity: 0.55; cursor: default; }
+  button.play-btn:focus-visible { outline: 2px solid var(--blue); outline-offset: 2px; }
+  svg.curve text { fill: var(--text-secondary); font-family: "IBM Plex Mono", monospace; }
+  svg.curve .axislabel { font-size: 11px; fill: var(--muted); }
+  svg.curve .phaselabel { font-size: 11.5px; font-weight: 600; }
+  svg.curve .calltitle { font-size: 12px; font-weight: 600; fill: var(--text-primary); }
+  svg.curve .callsub { font-size: 10.5px; fill: var(--text-secondary); }
+  .legend-row { display: flex; flex-wrap: wrap; gap: 14px 20px; padding-block: 16px 18px; }
+  .legend-item { display: flex; align-items: center; gap: 7px; font-size: 0.8rem; color: var(--text-secondary); }
+  .swatch { width: 11px; height: 11px; border-radius: 3px; flex-shrink: 0; }
+
+  /* ---------- battery tabs ---------- */
+  .tabbar { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 20px; }
+  .tabbtn {
+    font-family: "IBM Plex Mono", monospace;
+    font-size: 0.78rem;
+    letter-spacing: 0.03em;
+    background: var(--surface);
+    border: 1px solid var(--border-strong);
+    color: var(--text-secondary);
+    border-radius: 999px;
+    padding: 8px 16px;
+    cursor: pointer;
+  }
+  .tabbtn[aria-selected="true"] {
+    background: var(--text-primary);
+    color: var(--page);
+    border-color: var(--text-primary);
+  }
+  .tabbtn:focus-visible { outline: 2px solid var(--blue); outline-offset: 2px; }
+  .battery-panel {
+    display: none;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 26px;
+  }
+  .battery-panel.active { display: block; }
+  .battery-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 22px 28px; margin-top: 18px; }
+  .battery-grid h4 { font-size: 0.7rem; text-transform: uppercase; letter-spacing: 0.1em; color: var(--muted); font-family: "IBM Plex Mono", monospace; font-weight: 600; margin-bottom: 8px; }
+  .battery-grid ul { margin: 0; padding-left: 18px; color: var(--text-secondary); font-size: 0.92rem; }
+  .battery-grid li { margin-bottom: 4px; }
+  .badge-row { display: flex; gap: 8px; margin-top: 4px; flex-wrap: wrap; }
+  .badge {
+    font-family: "IBM Plex Mono", monospace;
+    font-size: 0.68rem;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    padding: 3px 9px;
+    border-radius: 999px;
+    border: 1px solid var(--border-strong);
+    color: var(--text-secondary);
+  }
+
+  /* ---------- coverage matrix ---------- */
+  .matrix-wrap { overflow-x: auto; margin-top: 24px; }
+  table.matrix { border-collapse: collapse; width: 100%; min-width: 620px; font-size: 0.86rem; }
+  table.matrix th, table.matrix td { padding: 10px 12px; text-align: left; border-bottom: 1px solid var(--gridline); }
+  table.matrix thead th { font-family: "IBM Plex Mono", monospace; font-size: 0.7rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); font-weight: 600; }
+  table.matrix td.quality { color: var(--text-primary); font-weight: 600; white-space: nowrap; }
+  .cov { display: inline-flex; align-items: center; gap: 7px; font-family: "IBM Plex Mono", monospace; font-size: 0.76rem; }
+  .cov-dot { width: 9px; height: 9px; border-radius: 2px; flex-shrink: 0; }
+  .cov-high .cov-dot { background: var(--blue); }
+  .cov-med .cov-dot { background: var(--blue); opacity: 0.55; }
+  .cov-low .cov-dot { background: var(--blue); opacity: 0.25; }
+  .cov-none .cov-dot { background: transparent; border: 1px solid var(--border-strong); }
+  .cov-none { color: var(--muted); }
+
+  /* ---------- glossary ---------- */
+  .gloss-list { display: grid; gap: 0; margin-top: 20px; border-top: 1px solid var(--gridline); }
+  .gloss-item { display: grid; grid-template-columns: minmax(160px, 240px) 1fr; gap: 20px; padding-block: 18px; border-bottom: 1px solid var(--gridline); }
+  .gloss-item dt { font-family: "IBM Plex Mono", monospace; font-weight: 600; color: var(--text-primary); font-size: 0.92rem; }
+  .gloss-item .formula { display: block; margin-top: 4px; font-size: 0.78rem; color: var(--blue); }
+  .gloss-item dd { margin: 0; color: var(--text-secondary); font-size: 0.92rem; }
+  @media (max-width: 640px) {
+    .gloss-item { grid-template-columns: 1fr; gap: 4px; }
+  }
+
+  /* ---------- attack finder ---------- */
+  .attack-layout { display: grid; grid-template-columns: minmax(220px, 300px) 1fr; gap: 24px; margin-top: 22px; align-items: start; }
+  @media (max-width: 760px) { .attack-layout { grid-template-columns: 1fr; } }
+  .symptom-list { display: flex; flex-direction: column; gap: 6px; }
+  .symptom-btn {
+    text-align: left;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-left: 3px solid transparent;
+    border-radius: 10px;
+    padding: 12px 14px;
+    cursor: pointer;
+    color: var(--text-primary);
+    font-size: 0.86rem;
+    font-weight: 500;
+  }
+  .symptom-btn .tag { display: block; font-family: "IBM Plex Mono", monospace; font-size: 0.68rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); margin-bottom: 3px; font-weight: 600; }
+  .symptom-btn[aria-pressed="true"] { border-left-color: var(--accent, var(--blue)); background: var(--surface-2); }
+  .symptom-btn:focus-visible { outline: 2px solid var(--blue); outline-offset: 2px; }
+  .attack-panel {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 26px 28px;
+  }
+  .attack-panel .eyebrow { margin-bottom: 8px; }
+  .attack-panel h3 { font-size: 1.35rem; margin-bottom: 14px; }
+  .attack-cols { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; margin-top: 18px; }
+  @media (max-width: 560px) { .attack-cols { grid-template-columns: 1fr; } }
+  .attack-cols h4 { font-family: "IBM Plex Mono", monospace; font-size: 0.7rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); font-weight: 600; margin-bottom: 8px; }
+  .attack-cols ul { margin: 0; padding-left: 18px; color: var(--text-secondary); font-size: 0.9rem; }
+  .attack-cols li { margin-bottom: 5px; }
+  .why-box { margin-top: 18px; padding: 14px 16px; background: var(--surface-2); border-radius: 10px; border-left: 3px solid var(--accent, var(--blue)); }
+  .why-box p { max-width: none; font-size: 0.9rem; margin: 0; color: var(--text-secondary); }
+
+  /* ---------- field notes ---------- */
+  .notes-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 18px; margin-top: 24px; }
+  .note-card { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 18px 20px; }
+  .note-card .num { font-family: "IBM Plex Mono", monospace; font-size: 0.72rem; color: var(--muted); }
+  .note-card h4 { font-size: 1rem; margin-top: 4px; margin-bottom: 8px; }
+  .note-card p { font-size: 0.88rem; margin: 0; }
+
+  /* ---------- sources ---------- */
+  .sources p { font-size: 0.88rem; }
+  footer.foot { padding-block: 32px 48px; }
+  footer.foot p { font-size: 0.78rem; color: var(--muted); max-width: 70ch; }
+
+  @media (prefers-reduced-motion: reduce) {
+    * { scroll-behavior: auto !important; }
+  }
+</style>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;700;800&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+
+<nav class="topnav">
+  <div class="wrap">
+    <div class="brand">FT⁄PLAYBOOK</div>
+    <div class="navlinks">
+      <a href="#why">Why Test</a>
+      <a href="#batteries">The Batteries</a>
+      <a href="#glossary">Reading the Curve</a>
+      <a href="#attack">Attack Finder</a>
+      <a href="#notes">Field Notes</a>
+      <a href="#sources">Sources</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="eyebrow">Strength &amp; conditioning · testing batteries</div>
+    <h1>Force-Time<br>Playbook</h1>
+    <p class="dek">Every testing day produces a stack of numbers. This is a field guide to what those numbers are actually measuring, how the three common S&amp;C testing batteries differ, and what to train when a specific metric comes back off — with the reasoning, not just the drill.</p>
+  </div>
+</header>
+
+<section id="why">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow" style="--accent:var(--blue)">01 — orientation</div>
+      <h2>Why test at all</h2>
+      <p>A testing battery exists to answer questions a stopwatch and a coach's eye can't fully answer on their own: how much force can this athlete produce, how fast can they produce it, is it balanced side to side, and is anything mechanically blocked from transferring up the chain. None of that replaces watching the delivery or the swing — it gives the eye a number to check itself against.</p>
+    </div>
+    <div class="battery-grid">
+      <div>
+        <h4>Individualize the program</h4>
+        <ul>
+          <li>Separates a force problem from a rate problem</li>
+          <li>Flags which qualities are actually the limiter</li>
+          <li>Prevents programming the same block for every athlete</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Track the season</h4>
+        <ul>
+          <li>Within-athlete trend matters more than any single value</li>
+          <li>Catches fatigue and under-recovery before it shows up as injury</li>
+          <li>Confirms an off-season block actually did what it was built to do</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Screen for risk</h4>
+        <ul>
+          <li>Surfaces L/R asymmetries before they become soft-tissue injuries</li>
+          <li>Flags mobility restrictions that force compensation elsewhere</li>
+          <li>Supports return-to-throw and return-to-play decisions with data</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="curve-section">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow" style="--accent:var(--orange)">02 — the shape of a rep</div>
+      <h2>Reading a force-time curve</h2>
+      <p>Almost every lab-battery metric is read off one shape: force plotted against time during a countermovement jump (CMJ). This is an idealized version of that curve — the real one from any given athlete is noisier — labeled with the phases and peaks that the metrics below are pulled from.</p>
+    </div>
+
+    <div class="curve-card">
+      <div class="curve-toolbar">
+        <div class="readout" id="curveReadout">Full rep shown at rest. Press play to step through phase by phase.</div>
+        <button class="play-btn" id="playBtn" type="button">▶ Play the rep</button>
+      </div>
+
+      <svg class="curve" viewBox="0 0 900 340" role="img" aria-label="Idealized force-time curve for a countermovement jump, showing quiet stance, unweighting, braking, propulsion, flight, and landing phases">
+        <!-- phase bands -->
+        <rect x="150" y="20" width="150" height="280" fill="var(--violet-tint)"></rect>
+        <rect x="300" y="20" width="120" height="280" fill="var(--orange-tint)"></rect>
+        <rect x="420" y="20" width="140" height="280" fill="var(--blue-tint)"></rect>
+        <rect x="560" y="20" width="160" height="280" fill="var(--aqua-tint)"></rect>
+        <rect x="720" y="20" width="140" height="280" fill="var(--yellow-tint)"></rect>
+
+        <!-- gridlines / BW reference -->
+        <line x1="60" y1="300" x2="860" y2="300" stroke="var(--baseline)" stroke-width="1.5"></line>
+        <line x1="60" y1="220" x2="860" y2="220" stroke="var(--gridline)" stroke-width="1" stroke-dasharray="4 4"></line>
+        <text x="866" y="224" class="axislabel">1 BW</text>
+        <text x="866" y="304" class="axislabel">0</text>
+        <text x="30" y="180" class="axislabel" transform="rotate(-90 30 180)">force →</text>
+        <text x="450" y="330" class="axislabel" text-anchor="middle">time →</text>
+
+        <!-- curve -->
+        <path d="M60,220 C90,220 120,220 150,220
+                 C182,220 205,262 230,288
+                 C252,300 272,258 300,220
+                 C320,190 336,108 360,68
+                 C380,40 398,122 420,148
+                 C446,120 462,104 480,92
+                 C505,150 530,232 560,300
+                 L720,300
+                 C726,268 736,80 748,44
+                 C758,90 778,182 792,212
+                 C812,224 832,220 860,220"
+              fill="none" stroke="var(--text-primary)" stroke-width="2.5" stroke-linecap="round"></path>
+
+        <!-- peak callouts -->
+        <circle cx="360" cy="68" r="4" fill="var(--orange)"></circle>
+        <text x="374" y="58" class="calltitle">Peak braking force</text>
+        <text x="374" y="72" class="callsub">~2.7–3.0 × bodyweight</text>
+
+        <circle cx="480" cy="92" r="4" fill="var(--blue)"></circle>
+        <text x="486" y="106" class="calltitle">Peak propulsive force</text>
+        <text x="486" y="120" class="callsub">drives takeoff velocity</text>
+
+        <circle cx="748" cy="44" r="4" fill="var(--yellow)"></circle>
+        <text x="754" y="58" class="calltitle">Landing spike</text>
+        <text x="754" y="72" class="callsub">second look at braking quality</text>
+
+        <!-- takeoff / flight brackets -->
+        <line x1="150" y1="312" x2="560" y2="312" stroke="var(--muted)" stroke-width="1"></line>
+        <text x="355" y="326" class="axislabel" text-anchor="middle">time to takeoff</text>
+        <line x1="560" y1="312" x2="720" y2="312" stroke="var(--muted)" stroke-width="1"></line>
+        <text x="640" y="326" class="axislabel" text-anchor="middle">flight time</text>
+
+        <!-- phase labels -->
+        <text x="225" y="34" class="phaselabel" text-anchor="middle" fill="var(--violet)">Unweighting</text>
+        <text x="360" y="34" class="phaselabel" text-anchor="middle" fill="var(--orange)">Braking</text>
+        <text x="490" y="34" class="phaselabel" text-anchor="middle" fill="var(--blue)">Propulsion</text>
+        <text x="640" y="34" class="phaselabel" text-anchor="middle" fill="var(--aqua)">Flight</text>
+        <text x="790" y="34" class="phaselabel" text-anchor="middle" fill="var(--yellow)">Landing</text>
+
+        <!-- animated marker, hidden until played -->
+        <circle id="marker" cx="60" cy="220" r="7" fill="var(--red)" opacity="0" stroke="var(--surface)" stroke-width="2"></circle>
+      </svg>
+
+      <div class="legend-row">
+        <div class="legend-item"><span class="swatch" style="background:var(--violet)"></span>Unweighting — athlete drops, force falls below bodyweight to start the countermovement</div>
+        <div class="legend-item"><span class="swatch" style="background:var(--orange)"></span>Braking — decelerating the fall; this is where eccentric quality shows up</div>
+        <div class="legend-item"><span class="swatch" style="background:var(--blue)"></span>Propulsion — pushing into the ground to accelerate upward off zero velocity</div>
+        <div class="legend-item"><span class="swatch" style="background:var(--aqua)"></span>Flight — airborne; duration converts directly to jump height</div>
+        <div class="legend-item"><span class="swatch" style="background:var(--yellow)"></span>Landing — reabsorbing force; a second, separate look at deceleration quality</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="batteries">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow" style="--accent:var(--blue)">03 — comparison</div>
+      <h2>Three batteries, three jobs</h2>
+      <p>"Testing battery" isn't one standard thing — a college program's force-plate day, a high school combine, and a return-to-throw mobility screen are answering different questions with different equipment. None is strictly better; each covers ground the others miss.</p>
+    </div>
+
+    <div class="tabbar" role="tablist" aria-label="Testing battery types">
+      <button class="tabbtn" role="tab" aria-selected="true" data-panel="lab" id="tab-lab">Force Plate / Lab</button>
+      <button class="tabbtn" role="tab" aria-selected="false" data-panel="field" id="tab-field">Field / Combine</button>
+      <button class="tabbtn" role="tab" aria-selected="false" data-panel="move" id="tab-move">Movement Screen</button>
+    </div>
+
+    <div class="battery-panel active" id="panel-lab" role="tabpanel" aria-labelledby="tab-lab">
+      <div class="badge-row">
+        <span class="badge">CMJ</span><span class="badge">Squat jump</span><span class="badge">IMTP</span><span class="badge">Drop jump / RSI</span>
+      </div>
+      <div class="battery-grid">
+        <div>
+          <h4>Equipment</h4>
+          <ul><li>Dual force plates (e.g. ForceDecks, Hawkin Dynamics)</li><li>Trained staff to QC each trial's curve</li></ul>
+        </div>
+        <div>
+          <h4>Best for</h4>
+          <ul><li>College and pro programs tracking an athlete across a season</li><li>Separating a strength deficit from a rate-of-force-development deficit</li><li>Return-to-play clearance using L/R symmetry</li></ul>
+        </div>
+        <div>
+          <h4>Limitation</h4>
+          <ul><li>Cost and setup time rule it out for most youth programs</li><li>Garbage-in curves (bad technique, false starts) need a trained eye to catch</li></ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="battery-panel" id="panel-field" role="tabpanel" aria-labelledby="tab-field">
+      <div class="badge-row">
+        <span class="badge">Vertical jump</span><span class="badge">Broad jump</span><span class="badge">10 / 30-yd sprint</span><span class="badge">Med ball throws</span><span class="badge">Grip strength</span>
+      </div>
+      <div class="battery-grid">
+        <div>
+          <h4>Equipment</h4>
+          <ul><li>Jump mat or Vertec, tape measure, stopwatch or timing gates</li><li>Medicine balls, hand dynamometer</li></ul>
+        </div>
+        <div>
+          <h4>Best for</h4>
+          <ul><li>Youth and high school programs, showcases, large-group testing days</li><li>A cheap, fast general-athleticism snapshot</li><li>Rotational power transfer via med ball throw distance</li></ul>
+        </div>
+        <div>
+          <h4>Limitation</h4>
+          <ul><li>Can't separate force from rate the way a force-time curve can</li><li>More noise from technique, fatigue, and surface than lab testing</li></ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="battery-panel" id="panel-move" role="tabpanel" aria-labelledby="tab-move">
+      <div class="badge-row">
+        <span class="badge">Shoulder IR / ER</span><span class="badge">Hip IR / ER</span><span class="badge">Ankle dorsiflexion</span><span class="badge">Single-leg squat</span><span class="badge">Y-balance</span>
+      </div>
+      <div class="battery-grid">
+        <div>
+          <h4>Equipment</h4>
+          <ul><li>Goniometer or inclinometer app</li><li>No force output measured — quality and range only</li></ul>
+        </div>
+        <div>
+          <h4>Best for</h4>
+          <ul><li>Injury-risk screening and identifying restrictions before they cause compensation</li><li>Return-to-throw progressions where pain-free range matters more than output</li><li>Explaining a mechanical fault that a force number alone won't reveal</li></ul>
+        </div>
+        <div>
+          <h4>Limitation</h4>
+          <ul><li>Doesn't quantify force, power, or speed at all</li><li>Screens capacity, not performance under load</li></ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="matrix-wrap">
+      <table class="matrix">
+        <thead>
+          <tr><th>Quality tested</th><th>Force plate / lab</th><th>Field / combine</th><th>Movement screen</th></tr>
+        </thead>
+        <tbody>
+          <tr><td class="quality">Maximal strength</td><td><span class="cov cov-high"><span class="cov-dot"></span>High</span></td><td><span class="cov cov-low"><span class="cov-dot"></span>Low</span></td><td><span class="cov cov-none"><span class="cov-dot"></span>None</span></td></tr>
+          <tr><td class="quality">Rate of force development</td><td><span class="cov cov-high"><span class="cov-dot"></span>High</span></td><td><span class="cov cov-med"><span class="cov-dot"></span>Medium</span></td><td><span class="cov cov-none"><span class="cov-dot"></span>None</span></td></tr>
+          <tr><td class="quality">Reactive / elastic strength</td><td><span class="cov cov-high"><span class="cov-dot"></span>High</span></td><td><span class="cov cov-low"><span class="cov-dot"></span>Low</span></td><td><span class="cov cov-none"><span class="cov-dot"></span>None</span></td></tr>
+          <tr><td class="quality">Linear speed</td><td><span class="cov cov-low"><span class="cov-dot"></span>Low</span></td><td><span class="cov cov-high"><span class="cov-dot"></span>High</span></td><td><span class="cov cov-none"><span class="cov-dot"></span>None</span></td></tr>
+          <tr><td class="quality">Rotational power transfer</td><td><span class="cov cov-med"><span class="cov-dot"></span>Medium</span></td><td><span class="cov cov-high"><span class="cov-dot"></span>High</span></td><td><span class="cov cov-low"><span class="cov-dot"></span>Low</span></td></tr>
+          <tr><td class="quality">Joint mobility / ROM</td><td><span class="cov cov-none"><span class="cov-dot"></span>None</span></td><td><span class="cov cov-none"><span class="cov-dot"></span>None</span></td><td><span class="cov cov-high"><span class="cov-dot"></span>High</span></td></tr>
+          <tr><td class="quality">L / R asymmetry</td><td><span class="cov cov-high"><span class="cov-dot"></span>High</span></td><td><span class="cov cov-low"><span class="cov-dot"></span>Low</span></td><td><span class="cov cov-med"><span class="cov-dot"></span>Medium</span></td></tr>
+          <tr><td class="quality">Injury-risk screening</td><td><span class="cov cov-med"><span class="cov-dot"></span>Medium</span></td><td><span class="cov cov-low"><span class="cov-dot"></span>Low</span></td><td><span class="cov cov-high"><span class="cov-dot"></span>High</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section id="glossary">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow" style="--accent:var(--aqua)">04 — glossary</div>
+      <h2>What the metrics actually mean</h2>
+      <p>Same curve, different questions. These are the numbers most testing reports lead with, and what each one is actually answering.</p>
+    </div>
+    <dl class="gloss-list">
+      <div class="gloss-item">
+        <dt>Jump height<span class="formula">from flight time or takeoff impulse</span></dt>
+        <dd>The single most reported number and the least specific one — it's an output of several qualities combined, so two athletes can hit the same height for opposite reasons.</dd>
+      </div>
+      <div class="gloss-item">
+        <dt>RSI-mod<span class="formula">jump height ÷ time to takeoff</span></dt>
+        <dd>Reactive Strength Index, modified for a CMJ. Blends how much force an athlete makes with how fast they make it — a low score means force and speed aren't being combined efficiently, whatever the raw numbers look like separately.</dd>
+      </div>
+      <div class="gloss-item">
+        <dt>Peak propulsive force<span class="formula">N/kg, relative to bodyweight</span></dt>
+        <dd>Maximum force during the push off the ground. The ceiling on how hard the athlete can push, independent of how fast they got there.</dd>
+      </div>
+      <div class="gloss-item">
+        <dt>Eccentric (braking) duration &amp; RFD</dt>
+        <dd>How quickly and forcefully the athlete stops their own downward motion. This is the quality that shows up as the front-leg block in a pitching delivery and the transfer point in a swing — poor braking here usually means poor braking there.</dd>
+      </div>
+      <div class="gloss-item">
+        <dt>IMTP peak force<span class="formula">isometric mid-thigh pull, absolute &amp; relative</span></dt>
+        <dd>A maximal-effort pull against an immovable bar. The cleanest available read on raw maximal strength, isolated from jumping technique or coordination.</dd>
+      </div>
+      <div class="gloss-item">
+        <dt>Dynamic Strength Index (DSI)<span class="formula">CMJ peak force ÷ IMTP peak force</span></dt>
+        <dd>Compares force made ballistically to force made maximally. A low DSI means the athlete has strength in reserve they aren't expressing quickly — a rate problem. A high DSI (near 1.0) means they're already expressing close to everything they've got — a strength-ceiling problem.</dd>
+      </div>
+      <div class="gloss-item">
+        <dt>L/R asymmetry index<span class="formula">% difference in force or impulse between limbs</span></dt>
+        <dd>How evenly force is split between the two legs. Baseball's rotational, single-side-dominant movement patterns make some asymmetry normal — but large or growing gaps are a recurring flag in injury-risk research.</dd>
+      </div>
+      <div class="gloss-item">
+        <dt>Sprint splits<span class="formula">0–10 yd vs 10–30 yd</span></dt>
+        <dd>Two different qualities living in one test. The first ten yards is acceleration — strength and shin angle out of a dead stop. Everything past it is closer to max velocity — stiffness and stride mechanics.</dd>
+      </div>
+      <div class="gloss-item">
+        <dt>Rotational med ball throw<span class="formula">distance or release velocity</span></dt>
+        <dd>How much of the lower-body force an athlete produces actually makes it up the chain into rotation. A gap between strong jump numbers and a weak throw here points at transfer, not raw force.</dd>
+      </div>
+    </dl>
+  </div>
+</section>
+
+<section id="attack">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow" style="--accent:var(--orange)">05 — attack finder</div>
+      <h2>What to attack, and why</h2>
+      <p>Pick the pattern that matches what a testing report is showing. Each one points at a different limiter — and training the wrong one is a common way a block stops producing results.</p>
+    </div>
+
+    <div class="attack-layout">
+      <div class="symptom-list" role="tablist" aria-label="Testing report patterns">
+        <button class="symptom-btn" role="tab" aria-pressed="true" data-case="force" style="--accent:var(--blue)">
+          <span class="tag">High DSI</span>Low jump height, long time to takeoff
+        </button>
+        <button class="symptom-btn" role="tab" aria-pressed="false" data-case="rate" style="--accent:var(--orange)">
+          <span class="tag">Low DSI</span>Strong IMTP, weak RSI-mod
+        </button>
+        <button class="symptom-btn" role="tab" aria-pressed="false" data-case="brake" style="--accent:var(--violet)">
+          <span class="tag">Braking</span>Long eccentric duration, mushy landing
+        </button>
+        <button class="symptom-btn" role="tab" aria-pressed="false" data-case="asym" style="--accent:var(--yellow)">
+          <span class="tag">Asymmetry</span>L/R force gap above ~10–15%
+        </button>
+        <button class="symptom-btn" role="tab" aria-pressed="false" data-case="speed" style="--accent:var(--aqua)">
+          <span class="tag">Speed</span>Slow 0–10, fine 10–30 (or reverse)
+        </button>
+        <button class="symptom-btn" role="tab" aria-pressed="false" data-case="mobility" style="--accent:var(--magenta)">
+          <span class="tag">Mobility</span>Restricted hip IR or shoulder ER
+        </button>
+        <button class="symptom-btn" role="tab" aria-pressed="false" data-case="transfer" style="--accent:var(--red)">
+          <span class="tag">Transfer</span>Strong jumps, weak rotational throw
+        </button>
+      </div>
+
+      <div class="attack-panel" id="attackPanel"></div>
+    </div>
+  </div>
+</section>
+
+<section id="notes">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow" style="--accent:var(--magenta)">06 — field notes</div>
+      <h2>Before you act on a number</h2>
+      <p>A testing battery is a tool a coach uses, not a verdict it hands down. A few ways it gets misread.</p>
+    </div>
+    <div class="notes-grid">
+      <div class="note-card"><div class="num">01</div><h4>Trend beats single day</h4><p>Sleep, travel, and prior-day training load all move force-plate numbers. One session is a data point; three to five sessions is a trend worth acting on.</p></div>
+      <div class="note-card"><div class="num">02</div><h4>Averages hide inconsistency</h4><p>Best-of-three can look fine while every rep tells a different story. Check the spread across trials, not just the top one.</p></div>
+      <div class="note-card"><div class="num">03</div><h4>Numbers don't override video</h4><p>Testing supports what a coach sees in the delivery or swing — it doesn't replace it. A clean number with an ugly movement pattern is still a flag.</p></div>
+      <div class="note-card"><div class="num">04</div><h4>Youth athletes need less inference</h4><p>Growth spurts change force output week to week. Prioritize general athleticism and movement quality over chasing a specific metric.</p></div>
+      <div class="note-card"><div class="num">05</div><h4>Return-to-throw is symmetry-first</h4><p>Pain-free range and side-to-side balance take priority over raw output until an athlete is fully cleared.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="sources" class="sources">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow" style="--accent:var(--blue)">07 — sources &amp; transparency</div>
+      <h2>Where this comes from</h2>
+    </div>
+    <p>Metric definitions and the training logic here follow established frameworks from force-plate and strength-and-conditioning literature — force-velocity profiling, the Dynamic Strength Index, and Reactive Strength Index are all standard, published concepts in that field. The force-time curve shown is an idealized illustration of a countermovement jump's shape, built to teach the phases and where each metric is pulled from — it is not a capture from an actual force plate or a specific athlete's data. Coverage ratings in the battery comparison reflect what each type of test is mechanically capable of measuring, not a specific program's results. Any specific athlete's own testing history in TRAQ remains the actual reference point for their program — this page is oriented for a coach reading a report, not a source of norms to test an athlete against.</p>
+  </div>
+</section>
+
+<footer class="foot">
+  <div class="wrap">
+    <p>Force-Time Playbook — a coach's field guide to strength &amp; conditioning testing batteries in baseball.</p>
+  </div>
+</footer>
+
+<script>
+(function () {
+  var tabs = document.querySelectorAll('.tabbar .tabbtn');
+  tabs.forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      tabs.forEach(function (b) { b.setAttribute('aria-selected', 'false'); });
+      document.querySelectorAll('.battery-panel').forEach(function (p) { p.classList.remove('active'); });
+      btn.setAttribute('aria-selected', 'true');
+      document.getElementById('panel-' + btn.dataset.panel).classList.add('active');
+    });
+  });
+
+  var ATTACKS = {
+    force: {
+      accent: 'var(--blue)',
+      eyebrow: 'Limiter: maximal strength',
+      title: 'Attack: raw force capacity',
+      focus: ['Trap bar or back squat, heavy loading (3–6 rep zone)', 'Heavy sled push / drag', 'Isometric mid-thigh pull practice at true max effort'],
+      avoid: ['More plyometrics or speed-strength work', 'Adding volume of the same jump testing', 'Assuming a "power" problem before a strength floor exists'],
+      why: 'When time to takeoff is long and DSI is high, the athlete is already expressing nearly all the force they have — the ceiling is the amount of force itself, not how fast they use it. Speed and elastic work built on top of a low strength floor tends to plateau fast, because force-velocity profiling shows there is no reserve strength left to convert into speed. Raise the ceiling first; the velocity work becomes more productive once it exists.'
+    },
+    rate: {
+      accent: 'var(--orange)',
+      eyebrow: 'Limiter: rate of force development',
+      title: 'Attack: ballistic &amp; reactive strength',
+      focus: ['Depth jumps and drop landings for reactive strength', 'Band-resisted or loaded jump squats', 'Contrast pairing: heavy strength set into a jump variation'],
+      avoid: ['Adding another block of pure max-strength training', 'Longer isometric holds — this athlete already has the strength'],
+      why: 'A low Dynamic Strength Index alongside a solid IMTP number means the strength is there but isn\'t being expressed quickly — the classic "strong but slow" profile. Baseball movements give an athlete well under 200ms to apply force in the delivery or the swing; ballistic and reactive training teaches the nervous system to express existing strength faster, which is what actually transfers to bat speed and throwing velocity in this profile.'
+    },
+    brake: {
+      accent: 'var(--violet)',
+      eyebrow: 'Limiter: eccentric / braking quality',
+      title: 'Attack: deceleration &amp; landing mechanics',
+      focus: ['Tempo eccentric squats (3–5 second lowering)', 'Depth landings, holding the bottom position', 'Single-leg landing drills with a stick-and-hold cue'],
+      avoid: ['Ignoring it because concentric numbers look fine', 'Adding more jumping volume without addressing how it lands'],
+      why: 'A long braking phase or a landing that never quite settles is a deceleration problem, not a power problem. The same quality shows up as the front-leg block that stops linear energy and redirects it into rotation during a pitching delivery, and as the swing\'s ability to stop the bat under control. It is also one of the more consistent markers tied to landing-related injury risk, which makes it worth attacking even when the rest of the profile looks clean.'
+    },
+    asym: {
+      accent: 'var(--yellow)',
+      eyebrow: 'Limiter: side-to-side imbalance',
+      title: 'Attack: unilateral training bias',
+      focus: ['Single-leg RDLs and split squats as primary, not accessory, work', 'Single-leg jump and landing variations', 'Re-test the asymmetry index every 4–6 weeks, not just jump height'],
+      avoid: ['Programming only bilateral lifts and hoping it self-corrects', 'Treating the number as fixed — asymmetry is trainable'],
+      why: 'Baseball loads the body asymmetrically by design — pitching, swinging, and throwing all favor one side. Some imbalance is normal, but a gap in the 10–15%+ range is a recurring flag in injury-risk literature, particularly for the trail leg in pitching and the back leg in hitting. Biasing programming toward the weaker side closes the gap directly rather than hoping general strength work evens it out.'
+    },
+    speed: {
+      accent: 'var(--aqua)',
+      eyebrow: 'Limiter: depends on which split is slow',
+      title: 'Attack: match the split, not "run more"',
+      focus: ['Slow 0–10, fine 10–30 → starting strength, shin angle, and resisted sled sprints from a dead stop', 'Fine 0–10, slow 10–30 → max-velocity mechanics, flying sprints, and elastic/bounding work'],
+      avoid: ['Generic conditioning or "more sprints" without identifying which phase is actually the limiter'],
+      why: 'Acceleration and max velocity are separate qualities with separate limiters — the first ten yards is closer to a strength expression out of a low position, while everything past it leans on stiffness and stride mechanics. Training the wrong half of the sprint (or both, generically) is the most common reason a team\'s "speed work" doesn\'t move a specific athlete\'s home-to-first or first-step range.'
+    },
+    mobility: {
+      accent: 'var(--magenta)',
+      eyebrow: 'Limiter: mechanical restriction',
+      title: 'Attack: targeted mobility, not more load',
+      focus: ['Joint-specific mobility work for the restricted range (e.g. hip IR, shoulder ER)', 'Delivery or swing mechanics review to see where the restriction shows up under speed', 'Re-screen before adding loaded rotational work back in'],
+      avoid: ['Loading a rotational or throwing pattern through a joint that\'s mechanically blocked', 'Assuming a strength or power fix will "work around" a restriction'],
+      why: 'Force can\'t transfer efficiently through a joint that physically can\'t reach the range the movement demands. A restricted trail-leg hip or a tight throwing shoulder usually shows up downstream as a compensation somewhere else in the chain — loading that compensation with more strength or power work tends to reinforce the fault and raise injury risk rather than fix the output.'
+    },
+    transfer: {
+      accent: 'var(--red)',
+      eyebrow: 'Limiter: kinetic-chain sequencing',
+      title: 'Attack: rotational power transfer',
+      focus: ['Rotational med ball throws and scoops, sequenced from the ground up', 'Cable or band chops emphasizing hip-to-shoulder separation', 'Video review of sequencing timing alongside the throw testing'],
+      avoid: ['More lower-body strength or jump work — the force is already there', 'Treating it as a strength gap when the jump numbers say otherwise'],
+      why: 'Strong jump and strength numbers next to a weak rotational throw is a transfer gap, not a production gap — the lower body is making force that isn\'t making it up the chain into rotation. This is a coordination and sequencing problem, and it responds to rotational, ground-up training far more than to adding more raw lower-body strength that the athlete already has.'
+    }
+  };
+
+  var symptomBtns = document.querySelectorAll('.symptom-btn');
+  var panel = document.getElementById('attackPanel');
+
+  function render(key) {
+    var a = ATTACKS[key];
+    panel.style.setProperty('--accent', a.accent);
+    panel.innerHTML =
+      '<div class="eyebrow">' + a.eyebrow + '</div>' +
+      '<h3>' + a.title + '</h3>' +
+      '<div class="attack-cols">' +
+        '<div><h4>Program focus</h4><ul>' + a.focus.map(function (f) { return '<li>' + f + '</li>'; }).join('') + '</ul></div>' +
+        '<div><h4>Don\'t reach for</h4><ul>' + a.avoid.map(function (f) { return '<li>' + f + '</li>'; }).join('') + '</ul></div>' +
+      '</div>' +
+      '<div class="why-box"><p>' + a.why + '</p></div>';
+  }
+
+  symptomBtns.forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      symptomBtns.forEach(function (b) { b.setAttribute('aria-pressed', 'false'); });
+      btn.setAttribute('aria-pressed', 'true');
+      render(btn.dataset.case);
+    });
+  });
+  render('force');
+
+  var marker = document.getElementById('marker');
+  var playBtn = document.getElementById('playBtn');
+  var readout = document.getElementById('curveReadout');
+  var reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  var phases = [
+    { x0: 60,  x1: 150, label: 'Quiet stance', desc: 'Standing still — this is the bodyweight baseline everything else is measured against.' },
+    { x0: 150, x1: 300, label: 'Unweighting', desc: 'Athlete drops into the countermovement; force falls below bodyweight.' },
+    { x0: 300, x1: 420, label: 'Braking (eccentric)', desc: 'Decelerating the fall — peak braking force lands here.' },
+    { x0: 420, x1: 560, label: 'Propulsion (concentric)', desc: 'Pushing into the ground from zero velocity — peak propulsive force lands here.' },
+    { x0: 560, x1: 720, label: 'Flight', desc: 'Airborne. Flight time is what jump height is actually calculated from.' },
+    { x0: 720, x1: 860, label: 'Landing', desc: 'Reabsorbing force on touchdown — a second, separate read on braking quality.' }
+  ];
+  var totalDuration = reduced ? 30 : 4200;
+  var pathTotalX = 800;
+
+  var pathEl = document.querySelector('svg.curve path');
+  var pathLen = pathEl.getTotalLength();
+
+  function pointAtX(targetX) {
+    var lo = 0, hi = pathLen, best = pathEl.getPointAtLength(0);
+    for (var i = 0; i < 22; i++) {
+      var mid = (lo + hi) / 2;
+      var p = pathEl.getPointAtLength(mid);
+      if (p.x < targetX) { lo = mid; } else { hi = mid; }
+      best = p;
+    }
+    return best;
+  }
+
+  var timers = [];
+  function clearTimers() { timers.forEach(clearTimeout); timers = []; }
+
+  playBtn.addEventListener('click', function () {
+    clearTimers();
+    playBtn.disabled = true;
+    marker.setAttribute('opacity', '1');
+    var startTime = performance.now();
+
+    function frame(now) {
+      var t = Math.min(1, (now - startTime) / totalDuration);
+      var x = 60 + t * pathTotalX;
+      var p = pointAtX(x);
+      marker.setAttribute('cx', p.x);
+      marker.setAttribute('cy', p.y);
+      if (t < 1) {
+        requestAnimationFrame(frame);
+      } else {
+        readout.innerHTML = '<b>Rep complete.</b> Press play to replay, or use the phase colors above to study a section.';
+        marker.setAttribute('opacity', '0');
+        playBtn.disabled = false;
+      }
+    }
+    requestAnimationFrame(frame);
+
+    phases.forEach(function (ph) {
+      var t0 = ((ph.x0 - 60) / pathTotalX) * totalDuration;
+      timers.push(setTimeout(function () {
+        readout.innerHTML = '<b>' + ph.label + '</b> — ' + ph.desc;
+      }, t0));
+    });
+  });
+})();
+</script>
