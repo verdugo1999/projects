@@ -324,6 +324,9 @@
 
   /* ---------- sources ---------- */
   .sources p { font-size: 0.88rem; }
+  .sources ul { margin-top: 18px; padding-left: 18px; color: var(--text-secondary); font-size: 0.86rem; columns: 2; column-gap: 28px; }
+  .sources li { margin-bottom: 8px; break-inside: avoid; }
+  @media (max-width: 640px) { .sources ul { columns: 1; } }
   footer.foot { padding-block: 32px 48px; }
   footer.foot p { font-size: 0.78rem; color: var(--muted); max-width: 70ch; }
 
@@ -340,8 +343,9 @@
     <div class="brand">FT⁄PLAYBOOK</div>
     <div class="navlinks">
       <a href="#why">Why Test</a>
-      <a href="#batteries">The Batteries</a>
-      <a href="#glossary">Reading the Curve</a>
+      <a href="#batteries">The Protocols</a>
+      <a href="#curve-section">Reading the Curve</a>
+      <a href="#glossary">Glossary</a>
       <a href="#attack">Attack Finder</a>
       <a href="#notes">Field Notes</a>
       <a href="#sources">Sources</a>
@@ -351,9 +355,9 @@
 
 <header class="hero">
   <div class="wrap">
-    <div class="eyebrow">Strength &amp; conditioning · testing batteries</div>
+    <div class="eyebrow">Driveline Baseball · force plate &amp; performance testing</div>
     <h1>Force-Time<br>Playbook</h1>
-    <p class="dek">Every testing day produces a stack of numbers. This is a field guide to what those numbers are actually measuring, how the three common S&amp;C testing batteries differ, and what to train when a specific metric comes back off — with the reasoning, not just the drill.</p>
+    <p class="dek">Driveline runs three separate testing protocols on every athlete — a force-plate assessment, a performance screen, and a movement screen — each chasing a different question. This is a breakdown of what Driveline actually measures in each one, the specific thresholds their coaches program against, and what to attack when a number comes back off, pulled directly from Driveline's own published protocols and research.</p>
   </div>
 </header>
 
@@ -361,32 +365,32 @@
   <div class="wrap">
     <div class="section-head">
       <div class="eyebrow" style="--accent:var(--blue)">01 — orientation</div>
-      <h2>Why test at all</h2>
-      <p>A testing battery exists to answer questions a stopwatch and a coach's eye can't fully answer on their own: how much force can this athlete produce, how fast can they produce it, is it balanced side to side, and is anything mechanically blocked from transferring up the chain. None of that replaces watching the delivery or the swing — it gives the eye a number to check itself against.</p>
+      <h2>Why Driveline tests at all</h2>
+      <p>Driveline's own write-up on its force-plate protocol is blunt about the goal: find which physical quality is actually holding an athlete back, then build the next training block around raising that one instead of guessing. Three ideas run through everything Driveline publishes about testing.</p>
     </div>
     <div class="battery-grid">
       <div>
-        <h4>Individualize the program</h4>
+        <h4>No perfect formula</h4>
         <ul>
-          <li>Separates a force problem from a rate problem</li>
-          <li>Flags which qualities are actually the limiter</li>
-          <li>Prevents programming the same block for every athlete</li>
+          <li>Two athletes with identical CMJ and IMTP numbers can still need different programs</li>
+          <li>Tissue properties, muscle-insertion geometry, and mechanical efficiency vary athlete to athlete</li>
+          <li>Driveline's own protocol write-up says so directly — there's no formula that fits everyone</li>
         </ul>
       </div>
       <div>
-        <h4>Track the season</h4>
+        <h4>Bucket-filling programming</h4>
         <ul>
-          <li>Within-athlete trend matters more than any single value</li>
-          <li>Catches fatigue and under-recovery before it shows up as injury</li>
-          <li>Confirms an off-season block actually did what it was built to do</li>
+          <li>Compare results across tests to find the relatively weakest quality</li>
+          <li>Build the next block around raising that bucket</li>
+          <li>Hold the athlete's other qualities at maintenance, not zero</li>
         </ul>
       </div>
       <div>
-        <h4>Screen for risk</h4>
+        <h4>A six-week retest cycle</h4>
         <ul>
-          <li>Surfaces L/R asymmetries before they become soft-tissue injuries</li>
-          <li>Flags mobility restrictions that force compensation elsewhere</li>
-          <li>Supports return-to-throw and return-to-play decisions with data</li>
+          <li>Initial assessment in the athlete's first training week</li>
+          <li>Retested every 6 weeks after that</li>
+          <li>Frequent enough to catch real change, spaced out enough not to interrupt throwing and lifting</li>
         </ul>
       </div>
     </div>
@@ -398,7 +402,7 @@
     <div class="section-head">
       <div class="eyebrow" style="--accent:var(--orange)">02 — the shape of a rep</div>
       <h2>Reading a force-time curve</h2>
-      <p>Almost every lab-battery metric is read off one shape: force plotted against time during a countermovement jump (CMJ). This is an idealized version of that curve — the real one from any given athlete is noisier — labeled with the phases and peaks that the metrics below are pulled from.</p>
+      <p>The Countermovement Jump, Squat Jump, and Repeated Hop Test are all read off the same shape: force plotted against time. This is an idealized version of a CMJ trial, modeled on Driveline's own protocol — hands on hips, four jumps with 10 seconds rest, jump height calculated from takeoff impulse rather than flight time — and labeled with the phases the metrics below are pulled from.</p>
     </div>
 
     <div class="curve-card">
@@ -482,72 +486,72 @@
   <div class="wrap">
     <div class="section-head">
       <div class="eyebrow" style="--accent:var(--blue)">03 — comparison</div>
-      <h2>Three batteries, three jobs</h2>
-      <p>"Testing battery" isn't one standard thing — a college program's force-plate day, a high school combine, and a return-to-throw mobility screen are answering different questions with different equipment. None is strictly better; each covers ground the others miss.</p>
+      <h2>Three protocols, three jobs</h2>
+      <p>Driveline doesn't run one testing day. A force-plate assessment, a performance screen, and a movement screen each answer a different question, with different equipment and different metrics. None replaces the others.</p>
     </div>
 
-    <div class="tabbar" role="tablist" aria-label="Testing battery types">
-      <button class="tabbtn" role="tab" aria-selected="true" data-panel="lab" id="tab-lab">Force Plate / Lab</button>
-      <button class="tabbtn" role="tab" aria-selected="false" data-panel="field" id="tab-field">Field / Combine</button>
+    <div class="tabbar" role="tablist" aria-label="Testing protocol types">
+      <button class="tabbtn" role="tab" aria-selected="true" data-panel="lab" id="tab-lab">Force Plate Assessment</button>
+      <button class="tabbtn" role="tab" aria-selected="false" data-panel="field" id="tab-field">Performance Screen</button>
       <button class="tabbtn" role="tab" aria-selected="false" data-panel="move" id="tab-move">Movement Screen</button>
     </div>
 
     <div class="battery-panel active" id="panel-lab" role="tabpanel" aria-labelledby="tab-lab">
       <div class="badge-row">
-        <span class="badge">CMJ</span><span class="badge">Squat jump</span><span class="badge">IMTP</span><span class="badge">Drop jump / RSI</span>
+        <span class="badge">IMTP</span><span class="badge">CMJ</span><span class="badge">Squat jump</span><span class="badge">10-to-5 hop test</span>
       </div>
       <div class="battery-grid">
         <div>
           <h4>Equipment</h4>
-          <ul><li>Dual force plates (e.g. ForceDecks, Hawkin Dynamics)</li><li>Trained staff to QC each trial's curve</li></ul>
+          <ul><li>Dual ForceDecks force plates</li><li>A rack or rig to fix the bar for the IMTP pull</li></ul>
         </div>
         <div>
           <h4>Best for</h4>
-          <ul><li>College and pro programs tracking an athlete across a season</li><li>Separating a strength deficit from a rate-of-force-development deficit</li><li>Return-to-play clearance using L/R symmetry</li></ul>
+          <ul><li>Separating a maximal-strength limiter (IMTP) from a power or reactive-strength limiter (CMJ, squat jump, hop test)</li><li>Longitudinal tracking — tested in week one, retested every 6 weeks</li><li>Feeding Driveline's own fastball-velocity prediction model</li></ul>
         </div>
         <div>
           <h4>Limitation</h4>
-          <ul><li>Cost and setup time rule it out for most youth programs</li><li>Garbage-in curves (bad technique, false starts) need a trained eye to catch</li></ul>
+          <ul><li>Needs a trained eye to catch bad trials — countermovement creeping into the IMTP, a false start on a jump</li><li>The CMJ alone can mask true concentric force production behind the stretch-shortening cycle, which is exactly why the squat jump exists</li></ul>
         </div>
       </div>
     </div>
 
     <div class="battery-panel" id="panel-field" role="tabpanel" aria-labelledby="tab-field">
       <div class="badge-row">
-        <span class="badge">Vertical jump</span><span class="badge">Broad jump</span><span class="badge">10 / 30-yd sprint</span><span class="badge">Med ball throws</span><span class="badge">Grip strength</span>
+        <span class="badge">Broad jump</span><span class="badge">Single-leg broad jump</span><span class="badge">Lateral jump</span><span class="badge">Vertical jump (Tendo)</span><span class="badge">Rotational chop / shot put</span>
       </div>
       <div class="battery-grid">
         <div>
           <h4>Equipment</h4>
-          <ul><li>Jump mat or Vertec, tape measure, stopwatch or timing gates</li><li>Medicine balls, hand dynamometer</li></ul>
+          <ul><li>Tendo unit (bar-speed sensor) for vertical jumps and submax lifts</li><li>Keiser cable machine, or medicine balls with a radar gun</li></ul>
         </div>
         <div>
           <h4>Best for</h4>
-          <ul><li>Youth and high school programs, showcases, large-group testing days</li><li>A cheap, fast general-athleticism snapshot</li><li>Rotational power transfer via med ball throw distance</li></ul>
+          <ul><li>A field-based athleticism read without dual force plates</li><li>Rotational power specifically — Keiser chop for pitchers, med ball shot put with radar as the alternative</li><li>Submax squat, deadlift, and bench on a tendo unit, or 3–5RM testing without one</li></ul>
         </div>
         <div>
           <h4>Limitation</h4>
-          <ul><li>Can't separate force from rate the way a force-time curve can</li><li>More noise from technique, fatigue, and surface than lab testing</li></ul>
+          <ul><li>Doesn't separate a strength deficit from a rate deficit the way dual force plates can</li><li>Power tests have to run before strength tests in the same session — power output fatigues faster and testing heavy lifts first would skew it</li></ul>
         </div>
       </div>
     </div>
 
     <div class="battery-panel" id="panel-move" role="tabpanel" aria-labelledby="tab-move">
       <div class="badge-row">
-        <span class="badge">Shoulder IR / ER</span><span class="badge">Hip IR / ER</span><span class="badge">Ankle dorsiflexion</span><span class="badge">Single-leg squat</span><span class="badge">Y-balance</span>
+        <span class="badge">Straight-leg raise</span><span class="badge">Hip IR / ER</span><span class="badge">Shoulder IR / ER strength</span><span class="badge">Shoulder IR / ER ROM</span><span class="badge">Grip strength</span>
       </div>
       <div class="battery-grid">
         <div>
           <h4>Equipment</h4>
-          <ul><li>Goniometer or inclinometer app</li><li>No force output measured — quality and range only</li></ul>
+          <ul><li>Goniometer, handheld dynamometer, grip dynamometer</li><li>Markerless motion capture (Kinetisense) where available, to remove rater-to-rater variability</li></ul>
         </div>
         <div>
           <h4>Best for</h4>
-          <ul><li>Injury-risk screening and identifying restrictions before they cause compensation</li><li>Return-to-throw progressions where pain-free range matters more than output</li><li>Explaining a mechanical fault that a force number alone won't reveal</li></ul>
+          <ul><li>One hard cutoff: external rotators should test at 60% or more of internal-rotation strength, or it's an injury-risk flag</li><li>Grip strength as an in-season proxy for CNS fatigue — a sharp drop from baseline is a recovery flag, not a strength problem</li><li>Tracking shoulder ROM across a season, since pitchers commonly gain external range and lose internal range as it goes on</li></ul>
         </div>
         <div>
           <h4>Limitation</h4>
-          <ul><li>Doesn't quantify force, power, or speed at all</li><li>Screens capacity, not performance under load</li></ul>
+          <ul><li>No force or power output measured — screens capacity and range, not performance under load</li><li>Only means something re-tested; a single screen can't say whether training changed anything</li></ul>
         </div>
       </div>
     </div>
@@ -555,17 +559,16 @@
     <div class="matrix-wrap">
       <table class="matrix">
         <thead>
-          <tr><th>Quality tested</th><th>Force plate / lab</th><th>Field / combine</th><th>Movement screen</th></tr>
+          <tr><th>Quality tested</th><th>Force plate assessment</th><th>Performance screen</th><th>Movement screen</th></tr>
         </thead>
         <tbody>
           <tr><td class="quality">Maximal strength</td><td><span class="cov cov-high"><span class="cov-dot"></span>High</span></td><td><span class="cov cov-low"><span class="cov-dot"></span>Low</span></td><td><span class="cov cov-none"><span class="cov-dot"></span>None</span></td></tr>
           <tr><td class="quality">Rate of force development</td><td><span class="cov cov-high"><span class="cov-dot"></span>High</span></td><td><span class="cov cov-med"><span class="cov-dot"></span>Medium</span></td><td><span class="cov cov-none"><span class="cov-dot"></span>None</span></td></tr>
-          <tr><td class="quality">Reactive / elastic strength</td><td><span class="cov cov-high"><span class="cov-dot"></span>High</span></td><td><span class="cov cov-low"><span class="cov-dot"></span>Low</span></td><td><span class="cov cov-none"><span class="cov-dot"></span>None</span></td></tr>
-          <tr><td class="quality">Linear speed</td><td><span class="cov cov-low"><span class="cov-dot"></span>Low</span></td><td><span class="cov cov-high"><span class="cov-dot"></span>High</span></td><td><span class="cov cov-none"><span class="cov-dot"></span>None</span></td></tr>
-          <tr><td class="quality">Rotational power transfer</td><td><span class="cov cov-med"><span class="cov-dot"></span>Medium</span></td><td><span class="cov cov-high"><span class="cov-dot"></span>High</span></td><td><span class="cov cov-low"><span class="cov-dot"></span>Low</span></td></tr>
+          <tr><td class="quality">Reactive / elastic strength (RSI)</td><td><span class="cov cov-high"><span class="cov-dot"></span>High</span></td><td><span class="cov cov-low"><span class="cov-dot"></span>Low</span></td><td><span class="cov cov-none"><span class="cov-dot"></span>None</span></td></tr>
+          <tr><td class="quality">Rotational power</td><td><span class="cov cov-none"><span class="cov-dot"></span>None</span></td><td><span class="cov cov-high"><span class="cov-dot"></span>High</span></td><td><span class="cov cov-none"><span class="cov-dot"></span>None</span></td></tr>
           <tr><td class="quality">Joint mobility / ROM</td><td><span class="cov cov-none"><span class="cov-dot"></span>None</span></td><td><span class="cov cov-none"><span class="cov-dot"></span>None</span></td><td><span class="cov cov-high"><span class="cov-dot"></span>High</span></td></tr>
           <tr><td class="quality">L / R asymmetry</td><td><span class="cov cov-high"><span class="cov-dot"></span>High</span></td><td><span class="cov cov-low"><span class="cov-dot"></span>Low</span></td><td><span class="cov cov-med"><span class="cov-dot"></span>Medium</span></td></tr>
-          <tr><td class="quality">Injury-risk screening</td><td><span class="cov cov-med"><span class="cov-dot"></span>Medium</span></td><td><span class="cov cov-low"><span class="cov-dot"></span>Low</span></td><td><span class="cov cov-high"><span class="cov-dot"></span>High</span></td></tr>
+          <tr><td class="quality">In-season fatigue monitoring</td><td><span class="cov cov-med"><span class="cov-dot"></span>Medium</span></td><td><span class="cov cov-none"><span class="cov-dot"></span>None</span></td><td><span class="cov cov-high"><span class="cov-dot"></span>High</span></td></tr>
         </tbody>
       </table>
     </div>
@@ -576,45 +579,45 @@
   <div class="wrap">
     <div class="section-head">
       <div class="eyebrow" style="--accent:var(--aqua)">04 — glossary</div>
-      <h2>What the metrics actually mean</h2>
-      <p>Same curve, different questions. These are the numbers most testing reports lead with, and what each one is actually answering.</p>
+      <h2>What the numbers actually mean</h2>
+      <p>The metrics Driveline actually reports off these protocols, in Driveline's own terms and thresholds.</p>
     </div>
     <dl class="gloss-list">
       <div class="gloss-item">
-        <dt>Jump height<span class="formula">from flight time or takeoff impulse</span></dt>
-        <dd>The single most reported number and the least specific one — it's an output of several qualities combined, so two athletes can hit the same height for opposite reasons.</dd>
+        <dt>Jump height (CMJ)<span class="formula">impulse–momentum method, not flight time</span></dt>
+        <dd>Driveline calculates jump height from takeoff impulse rather than flight time, since a flight-time calculation overestimates height when an athlete's landing posture differs from their takeoff posture. It's compared against facility norms by competition level — high school, college, MiLB, and pro.</dd>
       </div>
       <div class="gloss-item">
-        <dt>RSI-mod<span class="formula">jump height ÷ time to takeoff</span></dt>
-        <dd>Reactive Strength Index, modified for a CMJ. Blends how much force an athlete makes with how fast they make it — a low score means force and speed aren't being combined efficiently, whatever the raw numbers look like separately.</dd>
+        <dt>Eccentric Utilization Ratio (EUR)<span class="formula">CMJ height ÷ squat jump height</span></dt>
+        <dd>Compares a jump that uses the stretch-shortening cycle (CMJ) to one that doesn't (squat jump). Driveline's target range is 1.1–1.2 — a 10–20% CMJ advantage. Below that, the countermovement isn't adding much; above it, the athlete is leaning on the stretch reflex more than raw concentric strength.</dd>
       </div>
       <div class="gloss-item">
-        <dt>Peak propulsive force<span class="formula">N/kg, relative to bodyweight</span></dt>
-        <dd>Maximum force during the push off the ground. The ceiling on how hard the athlete can push, independent of how fast they got there.</dd>
+        <dt>Net Peak Force (NPF)<span class="formula">IMTP peak force, bodyweight subtracted</span></dt>
+        <dd>Driveline's cleanest read on raw maximal strength — bodyweight is subtracted out so athletes can be compared regardless of size. Driveline's own programming threshold is 3000N: below it, the next block is strength-focused; above it, the result gets weighed against CMJ height to decide what to train next.</dd>
       </div>
       <div class="gloss-item">
-        <dt>Eccentric (braking) duration &amp; RFD</dt>
-        <dd>How quickly and forcefully the athlete stops their own downward motion. This is the quality that shows up as the front-leg block in a pitching delivery and the transfer point in a swing — poor braking here usually means poor braking there.</dd>
+        <dt>Relative strength<span class="formula">Net Peak Force ÷ bodyweight</span></dt>
+        <dd>Tracks strength independent of body-composition change. An athlete adding muscle should hold or improve this number; an athlete cutting fat should see it rise even if absolute force dips slightly.</dd>
       </div>
       <div class="gloss-item">
-        <dt>IMTP peak force<span class="formula">isometric mid-thigh pull, absolute &amp; relative</span></dt>
-        <dd>A maximal-effort pull against an immovable bar. The cleanest available read on raw maximal strength, isolated from jumping technique or coordination.</dd>
+        <dt>Force at 100/150/200/250ms<span class="formula">net IMTP force, sampled at fixed time points</span></dt>
+        <dd>Driveline's proxy for rate of force development. A direct RFD calculation off the raw curve is too noisy to trust rep to rep, so sampling force at fixed intervals gets a cleaner read on how fast, not just how much, force is being produced.</dd>
       </div>
       <div class="gloss-item">
-        <dt>Dynamic Strength Index (DSI)<span class="formula">CMJ peak force ÷ IMTP peak force</span></dt>
-        <dd>Compares force made ballistically to force made maximally. A low DSI means the athlete has strength in reserve they aren't expressing quickly — a rate problem. A high DSI (near 1.0) means they're already expressing close to everything they've got — a strength-ceiling problem.</dd>
+        <dt>RSI-mod (CMJ) vs. RSI (hop test)<span class="formula">jump height ÷ time to takeoff · flight time ÷ ground contact time</span></dt>
+        <dd>Two different reactive-strength numbers off two different tests. CMJ's RSI-mod is one of the four inputs to Driveline's own fastball-velocity prediction model. The hop test's RSI comes with a hard cutoff: below 2.0 starts an athlete on a beginner plyometric progression, above 2.0 on intermediate — Driveline's in-gym average sits around 2.6.</dd>
       </div>
       <div class="gloss-item">
-        <dt>L/R asymmetry index<span class="formula">% difference in force or impulse between limbs</span></dt>
-        <dd>How evenly force is split between the two legs. Baseball's rotational, single-side-dominant movement patterns make some asymmetry normal — but large or growing gaps are a recurring flag in injury-risk research.</dd>
+        <dt>Asymmetry index<span class="formula">% difference in force or impulse, left vs. right</span></dt>
+        <dd>Driveline flags eccentric asymmetries above 15% as linked to higher lower-body injury risk, and steps in once an athlete shows a consistent pattern near or above that line. Results in the 20–25%+ range often show up with an existing or past injury that hasn't fully resolved. It's task-dependent — a clean CMJ and an asymmetric IMTP can show up in the same athlete — so one number is a cue to look closer, not a verdict.</dd>
       </div>
       <div class="gloss-item">
-        <dt>Sprint splits<span class="formula">0–10 yd vs 10–30 yd</span></dt>
-        <dd>Two different qualities living in one test. The first ten yards is acceleration — strength and shin angle out of a dead stop. Everything past it is closer to max velocity — stiffness and stride mechanics.</dd>
+        <dt>Shoulder ER:IR strength ratio<span class="formula">external rotation ÷ internal rotation, handheld dynamometer</span></dt>
+        <dd>One of the few hard cutoffs in Driveline's movement screen: external rotators should test at 60% or more of internal-rotation strength. Below that ratio is treated as an injury-risk flag on the throwing shoulder.</dd>
       </div>
       <div class="gloss-item">
-        <dt>Rotational med ball throw<span class="formula">distance or release velocity</span></dt>
-        <dd>How much of the lower-body force an athlete produces actually makes it up the chain into rotation. A gap between strong jump numbers and a weak throw here points at transfer, not raw force.</dd>
+        <dt>Grip strength<span class="formula">handheld dynamometer, tracked against an athlete's own baseline</span></dt>
+        <dd>Less a strength test than a fatigue gauge. A sharp in-season drop from an athlete's own baseline is read as central-nervous-system fatigue rather than a training target — the response is to back off load, not add grip work.</dd>
       </div>
     </dl>
   </div>
@@ -625,31 +628,31 @@
     <div class="section-head">
       <div class="eyebrow" style="--accent:var(--orange)">05 — attack finder</div>
       <h2>What to attack, and why</h2>
-      <p>Pick the pattern that matches what a testing report is showing. Each one points at a different limiter — and training the wrong one is a common way a block stops producing results.</p>
+      <p>Pick the pattern that matches what a Driveline assessment is showing. Each one comes straight from how Driveline's own coaches read these tests against each other, and the training response they build around it.</p>
     </div>
 
     <div class="attack-layout">
       <div class="symptom-list" role="tablist" aria-label="Testing report patterns">
-        <button class="symptom-btn" role="tab" aria-pressed="true" data-case="force" style="--accent:var(--blue)">
-          <span class="tag">High DSI</span>Low jump height, long time to takeoff
+        <button class="symptom-btn" role="tab" aria-pressed="true" data-case="bucket" style="--accent:var(--blue)">
+          <span class="tag">Bucket-filling</span>CMJ height and IMTP strength don't match
         </button>
-        <button class="symptom-btn" role="tab" aria-pressed="false" data-case="rate" style="--accent:var(--orange)">
-          <span class="tag">Low DSI</span>Strong IMTP, weak RSI-mod
-        </button>
-        <button class="symptom-btn" role="tab" aria-pressed="false" data-case="brake" style="--accent:var(--violet)">
-          <span class="tag">Braking</span>Long eccentric duration, mushy landing
+        <button class="symptom-btn" role="tab" aria-pressed="false" data-case="eur" style="--accent:var(--orange)">
+          <span class="tag">EUR</span>Squat jump vs. CMJ gap outside 1.1–1.2
         </button>
         <button class="symptom-btn" role="tab" aria-pressed="false" data-case="asym" style="--accent:var(--yellow)">
-          <span class="tag">Asymmetry</span>L/R force gap above ~10–15%
+          <span class="tag">Asymmetry</span>Eccentric asymmetry at or above 15%
         </button>
-        <button class="symptom-btn" role="tab" aria-pressed="false" data-case="speed" style="--accent:var(--aqua)">
-          <span class="tag">Speed</span>Slow 0–10, fine 10–30 (or reverse)
+        <button class="symptom-btn" role="tab" aria-pressed="false" data-case="rsi" style="--accent:var(--aqua)">
+          <span class="tag">RSI</span>Hop-test RSI below 2.0
         </button>
-        <button class="symptom-btn" role="tab" aria-pressed="false" data-case="mobility" style="--accent:var(--magenta)">
-          <span class="tag">Mobility</span>Restricted hip IR or shoulder ER
+        <button class="symptom-btn" role="tab" aria-pressed="false" data-case="shoulder" style="--accent:var(--magenta)">
+          <span class="tag">Shoulder</span>External rotation below 60% of internal
         </button>
-        <button class="symptom-btn" role="tab" aria-pressed="false" data-case="transfer" style="--accent:var(--red)">
-          <span class="tag">Transfer</span>Strong jumps, weak rotational throw
+        <button class="symptom-btn" role="tab" aria-pressed="false" data-case="velocity-gap" style="--accent:var(--violet)">
+          <span class="tag">Velocity model</span>Mound velo doesn't match the predicted number
+        </button>
+        <button class="symptom-btn" role="tab" aria-pressed="false" data-case="jump-myth" style="--accent:var(--red)">
+          <span class="tag">Myth-bust</span>Chasing vertical jump height for velocity
         </button>
       </div>
 
@@ -663,14 +666,15 @@
     <div class="section-head">
       <div class="eyebrow" style="--accent:var(--magenta)">06 — field notes</div>
       <h2>Before you act on a number</h2>
-      <p>A testing battery is a tool a coach uses, not a verdict it hands down. A few ways it gets misread.</p>
+      <p>Testing supports a Driveline coach's program — it doesn't replace it. A few things straight from how Driveline treats its own numbers.</p>
     </div>
     <div class="notes-grid">
-      <div class="note-card"><div class="num">01</div><h4>Trend beats single day</h4><p>Sleep, travel, and prior-day training load all move force-plate numbers. One session is a data point; three to five sessions is a trend worth acting on.</p></div>
-      <div class="note-card"><div class="num">02</div><h4>Averages hide inconsistency</h4><p>Best-of-three can look fine while every rep tells a different story. Check the spread across trials, not just the top one.</p></div>
-      <div class="note-card"><div class="num">03</div><h4>Numbers don't override video</h4><p>Testing supports what a coach sees in the delivery or swing — it doesn't replace it. A clean number with an ugly movement pattern is still a flag.</p></div>
-      <div class="note-card"><div class="num">04</div><h4>Youth athletes need less inference</h4><p>Growth spurts change force output week to week. Prioritize general athleticism and movement quality over chasing a specific metric.</p></div>
-      <div class="note-card"><div class="num">05</div><h4>Return-to-throw is symmetry-first</h4><p>Pain-free range and side-to-side balance take priority over raw output until an athlete is fully cleared.</p></div>
+      <div class="note-card"><div class="num">01</div><h4>No perfect formula</h4><p>Driveline's own write-up on its four-test protocol says so directly: tissue properties, muscle-insertion geometry, and mechanical efficiency mean identical numbers can call for different programs.</p></div>
+      <div class="note-card"><div class="num">02</div><h4>Re-testing is what matters</h4><p>Driveline's movement-screen philosophy: a screen only tells you something once you retest it. Otherwise there's no way to know whether training changed anything.</p></div>
+      <div class="note-card"><div class="num">03</div><h4>The CMJ can hide fatigue the squat jump won't</h4><p>Driveline runs the squat jump specifically because the CMJ's stretch-shortening cycle can mask a real drop in concentric force production.</p></div>
+      <div class="note-card"><div class="num">04</div><h4>The IMTP barely needs a warm-up to trust</h4><p>Driveline notes the IMTP shows limited benefit from familiarization — low variance between sessions, so a change in the number is more likely real than a technique effect.</p></div>
+      <div class="note-card"><div class="num">05</div><h4>Grip strength is a fatigue gauge, not a target</h4><p>A sharp in-season drop from baseline reads as central-nervous-system fatigue to Driveline, not something to train through.</p></div>
+      <div class="note-card"><div class="num">06</div><h4>Asymmetry is task-dependent</h4><p>The same athlete can test clean on the CMJ and asymmetric on the IMTP. Driveline treats one number as a reason to look closer, not a verdict on its own.</p></div>
     </div>
   </div>
 </section>
@@ -681,13 +685,25 @@
       <div class="eyebrow" style="--accent:var(--blue)">07 — sources &amp; transparency</div>
       <h2>Where this comes from</h2>
     </div>
-    <p>Metric definitions and the training logic here follow established frameworks from force-plate and strength-and-conditioning literature — force-velocity profiling, the Dynamic Strength Index, and Reactive Strength Index are all standard, published concepts in that field. The force-time curve shown is an idealized illustration of a countermovement jump's shape, built to teach the phases and where each metric is pulled from — it is not a capture from an actual force plate or a specific athlete's data. Coverage ratings in the battery comparison reflect what each type of test is mechanically capable of measuring, not a specific program's results. Any specific athlete's own testing history in TRAQ remains the actual reference point for their program — this page is oriented for a coach reading a report, not a source of norms to test an athlete against.</p>
+    <p>Every metric, threshold, and training implication on this page is pulled directly from Driveline Baseball's own published assessment protocol and research, not general industry norms. The countermovement jump curve shown is an idealized illustration of the shape Driveline's own protocol produces — not a capture from an actual trial or a specific athlete's data. A couple of areas, including the full write-up on hip internal rotation, sit behind Driveline's own Plus membership and aren't reflected here beyond what's publicly published. Any specific athlete's own testing history in TRAQ is still the real reference point for their program.</p>
+    <ul>
+      <li><a href="https://www.drivelinebaseball.com/2020/11/what-is-the-counter-movement-jump-cmj-test/" target="_blank" rel="noopener">What is the Countermovement Jump (CMJ) Test?</a></li>
+      <li><a href="https://www.drivelinebaseball.com/2020/12/what-is-the-squat-jump-test-and-why-use-it/" target="_blank" rel="noopener">What is the Squat Jump Test and why use it?</a></li>
+      <li><a href="https://www.drivelinebaseball.com/2020/12/isometric-mid-thigh-pull-imtp-strength-testing/" target="_blank" rel="noopener">Isometric Mid-Thigh Pull (IMTP) Strength Testing</a></li>
+      <li><a href="https://www.drivelinebaseball.com/2020/11/high-performance-assessment-strength-testing-using-force-plates/" target="_blank" rel="noopener">High Performance Assessment: Strength Testing Using Force Plates</a></li>
+      <li><a href="https://www.drivelinebaseball.com/2020/12/what-is-the-10-to-5-repeated-hop-test/" target="_blank" rel="noopener">What is the 10 to 5 Repeated Hop Test?</a></li>
+      <li><a href="https://www.drivelinebaseball.com/2021/05/predicted-pitch-velocity/" target="_blank" rel="noopener">Predicted Velocity Through Jump and Strength Testing</a></li>
+      <li><a href="https://www.drivelinebaseball.com/2016/09/examining-the-relationship-between-vertical-jump-force-and-velocity/" target="_blank" rel="noopener">Examining the Relationship Between Vertical Jump Force and Velocity</a></li>
+      <li><a href="https://www.drivelinebaseball.com/2017/05/athlete-screening-part-1-movement-screens/" target="_blank" rel="noopener">Athlete Screening Part 1: Movement Screens</a></li>
+      <li><a href="https://www.drivelinebaseball.com/2017/05/athlete-screening-part-2-performance-screens/" target="_blank" rel="noopener">Athlete Screening Part 2: Performance Screens</a></li>
+      <li><a href="https://www.drivelinebaseball.com/2017/05/mobility-pitching-mechanics/" target="_blank" rel="noopener">Mobility &amp; Pitching Mechanics</a></li>
+    </ul>
   </div>
 </section>
 
 <footer class="foot">
   <div class="wrap">
-    <p>Force-Time Playbook — a coach's field guide to strength &amp; conditioning testing batteries in baseball.</p>
+    <p>Force-Time Playbook — how Driveline Baseball actually reads its own strength &amp; conditioning testing battery.</p>
   </div>
 </footer>
 
@@ -704,61 +720,105 @@
   });
 
   var ATTACKS = {
-    force: {
+    bucket: {
       accent: 'var(--blue)',
-      eyebrow: 'Limiter: maximal strength',
-      title: 'Attack: raw force capacity',
-      focus: ['Trap bar or back squat, heavy loading (3–6 rep zone)', 'Heavy sled push / drag', 'Isometric mid-thigh pull practice at true max effort'],
-      avoid: ['More plyometrics or speed-strength work', 'Adding volume of the same jump testing', 'Assuming a "power" problem before a strength floor exists'],
-      why: 'When time to takeoff is long and DSI is high, the athlete is already expressing nearly all the force they have — the ceiling is the amount of force itself, not how fast they use it. Speed and elastic work built on top of a low strength floor tends to plateau fast, because force-velocity profiling shows there is no reserve strength left to convert into speed. Raise the ceiling first; the velocity work becomes more productive once it exists.'
+      eyebrow: 'Driveline logic: bucket-filling',
+      title: 'Attack: whichever quality is behind',
+      focus: [
+        'CMJ height low, IMTP Net Peak Force above 3000N → power-focused block: squat-jump-style concentric/ballistic work, hop-test plyometrics matched to the athlete\'s RSI level',
+        'CMJ height good, IMTP Net Peak Force below 3000N → strength-focused block first: heavy pulling work toward the IMTP position before adding more power'
+      ],
+      avoid: [
+        'Running a max-strength block on an athlete who already tests above 3000N without checking what their CMJ says next',
+        'Adding more jump volume onto an athlete whose IMTP hasn\'t cleared Driveline\'s own strength threshold'
+      ],
+      why: 'Driveline programs off the gap between these two tests, not either number alone. The CMJ is Driveline\'s explosive-strength read and the IMTP is their maximal-strength read; comparing them against each other — Driveline\'s own "bucket-filling" language for it — tells a coach which quality is actually behind, so the next block goes there instead of wherever felt like the obvious lift to add.'
     },
-    rate: {
+    eur: {
       accent: 'var(--orange)',
-      eyebrow: 'Limiter: rate of force development',
-      title: 'Attack: ballistic &amp; reactive strength',
-      focus: ['Depth jumps and drop landings for reactive strength', 'Band-resisted or loaded jump squats', 'Contrast pairing: heavy strength set into a jump variation'],
-      avoid: ['Adding another block of pure max-strength training', 'Longer isometric holds — this athlete already has the strength'],
-      why: 'A low Dynamic Strength Index alongside a solid IMTP number means the strength is there but isn\'t being expressed quickly — the classic "strong but slow" profile. Baseball movements give an athlete well under 200ms to apply force in the delivery or the swing; ballistic and reactive training teaches the nervous system to express existing strength faster, which is what actually transfers to bat speed and throwing velocity in this profile.'
-    },
-    brake: {
-      accent: 'var(--violet)',
-      eyebrow: 'Limiter: eccentric / braking quality',
-      title: 'Attack: deceleration &amp; landing mechanics',
-      focus: ['Tempo eccentric squats (3–5 second lowering)', 'Depth landings, holding the bottom position', 'Single-leg landing drills with a stick-and-hold cue'],
-      avoid: ['Ignoring it because concentric numbers look fine', 'Adding more jumping volume without addressing how it lands'],
-      why: 'A long braking phase or a landing that never quite settles is a deceleration problem, not a power problem. The same quality shows up as the front-leg block that stops linear energy and redirects it into rotation during a pitching delivery, and as the swing\'s ability to stop the bat under control. It is also one of the more consistent markers tied to landing-related injury risk, which makes it worth attacking even when the rest of the profile looks clean.'
+      eyebrow: 'Driveline logic: Eccentric Utilization Ratio',
+      title: 'Attack: whichever side of 1.1–1.2 they\'re on',
+      focus: [
+        'EUR above 1.2 (squat jump well below CMJ) → concentric strength work: floor pulls, trap bar deadlifts, non-countermovement box jumps',
+        'EUR below 1.1 (squat jump close to CMJ) → eccentric strength and plyometrics: depth jumps, hang cleans'
+      ],
+      avoid: [
+        'Reading CMJ height alone without also running the squat jump — a good CMJ can hide a concentric weakness the stretch-shortening cycle is covering for',
+        'Programming the same jump variation regardless of which direction the ratio points'
+      ],
+      why: 'Driveline runs the squat jump specifically because the CMJ can mask true concentric force production behind the stretch-shortening cycle. EUR — CMJ height divided by squat jump height — shows which way that\'s cutting: above Driveline\'s 1.1–1.2 target, the athlete is leaning on the stretch reflex more than raw concentric strength; below it, the countermovement isn\'t buying them much and eccentric quality is the gap.'
     },
     asym: {
       accent: 'var(--yellow)',
-      eyebrow: 'Limiter: side-to-side imbalance',
+      eyebrow: 'Driveline logic: eccentric asymmetry',
       title: 'Attack: unilateral training bias',
-      focus: ['Single-leg RDLs and split squats as primary, not accessory, work', 'Single-leg jump and landing variations', 'Re-test the asymmetry index every 4–6 weeks, not just jump height'],
-      avoid: ['Programming only bilateral lifts and hoping it self-corrects', 'Treating the number as fixed — asymmetry is trainable'],
-      why: 'Baseball loads the body asymmetrically by design — pitching, swinging, and throwing all favor one side. Some imbalance is normal, but a gap in the 10–15%+ range is a recurring flag in injury-risk literature, particularly for the trail leg in pitching and the back leg in hitting. Biasing programming toward the weaker side closes the gap directly rather than hoping general strength work evens it out.'
+      focus: [
+        'Single-leg RDLs and split squats as primary work, not accessory volume',
+        'Target the specific jump phase — braking or propulsive — where the asymmetry actually shows up',
+        'Re-test every 6 weeks alongside the rest of the force-plate battery, not on its own'
+      ],
+      avoid: [
+        'Treating one high-asymmetry session as decisive — asymmetry is task-dependent, and the same athlete can look clean on the CMJ and asymmetric on the IMTP',
+        'Ignoring a consistent same-side pattern across trials — that pattern, not the raw percentage, is what force-plate research has tied to injury history'
+      ],
+      why: 'Driveline flags eccentric asymmetry above 15% as linked to higher lower-body injury risk, and steps in once an athlete shows a consistent pattern near or above that line; results in the 20–25%+ range often come with an existing or past injury that hasn\'t fully cleared. Force-plate research Driveline cites on this found athletes with ACL injury history tended to favor the same side on the same phase across repeated trials, while athletes with a clean history showed no such pattern — so the read isn\'t just the percentage, it\'s whether the same side keeps showing up.'
     },
-    speed: {
+    rsi: {
       accent: 'var(--aqua)',
-      eyebrow: 'Limiter: depends on which split is slow',
-      title: 'Attack: match the split, not "run more"',
-      focus: ['Slow 0–10, fine 10–30 → starting strength, shin angle, and resisted sled sprints from a dead stop', 'Fine 0–10, slow 10–30 → max-velocity mechanics, flying sprints, and elastic/bounding work'],
-      avoid: ['Generic conditioning or "more sprints" without identifying which phase is actually the limiter'],
-      why: 'Acceleration and max velocity are separate qualities with separate limiters — the first ten yards is closer to a strength expression out of a low position, while everything past it leans on stiffness and stride mechanics. Training the wrong half of the sprint (or both, generically) is the most common reason a team\'s "speed work" doesn\'t move a specific athlete\'s home-to-first or first-step range.'
+      eyebrow: 'Driveline logic: reactive strength index',
+      title: 'Attack: a plyometric progression matched to their level',
+      focus: [
+        'Below 2.0 on the 10-to-5 hop test → beginner plyometric progression',
+        'Above 2.0 → intermediate progression; advanced work waits until intermediate is cleared'
+      ],
+      avoid: [
+        'Starting an athlete on advanced plyometrics because their CMJ or strength numbers look advanced — RSI is its own gate',
+        'Re-testing more often than needed to catch real change — Driveline\'s data shows RSI holds up across a training block, so one off session is more likely noise than a real drop'
+      ],
+      why: 'RSI — flight time divided by ground contact time — is Driveline\'s read on how fast an athlete can cycle from eccentric to concentric, the same quality behind a pitcher\'s back-leg drive and a hitter\'s load-to-launch. It\'s also one of the few metrics that holds up across a fatigued training block, which is why Driveline gates plyometric progression with a hard cutoff instead of judging it session to session. RSI is also one of the four inputs in Driveline\'s own fastball-velocity model, alongside squat jump peak power, CMJ RSI-mod, and IMTP Net Peak Force.'
     },
-    mobility: {
+    shoulder: {
       accent: 'var(--magenta)',
-      eyebrow: 'Limiter: mechanical restriction',
-      title: 'Attack: targeted mobility, not more load',
-      focus: ['Joint-specific mobility work for the restricted range (e.g. hip IR, shoulder ER)', 'Delivery or swing mechanics review to see where the restriction shows up under speed', 'Re-screen before adding loaded rotational work back in'],
-      avoid: ['Loading a rotational or throwing pattern through a joint that\'s mechanically blocked', 'Assuming a strength or power fix will "work around" a restriction'],
-      why: 'Force can\'t transfer efficiently through a joint that physically can\'t reach the range the movement demands. A restricted trail-leg hip or a tight throwing shoulder usually shows up downstream as a compensation somewhere else in the chain — loading that compensation with more strength or power work tends to reinforce the fault and raise injury risk rather than fix the output.'
+      eyebrow: 'Driveline logic: shoulder ER:IR ratio',
+      title: 'Attack: external-rotator strength, directly',
+      focus: [
+        'Band and cuff work isolating external rotation, dosed toward getting the ratio back over 60%',
+        'Track shoulder internal/external ROM across the season — Driveline\'s screen notes pitchers commonly gain external range and lose internal range as the year goes on',
+        'Re-test with the handheld dynamometer rather than judging it by feel'
+      ],
+      avoid: [
+        'General upper-body strength work that doesn\'t isolate the external rotators specifically',
+        'Skipping the ROM side of the screen — a strength ratio and a range-of-motion deficit can move independently through a season'
+      ],
+      why: 'Driveline\'s movement screen uses a specific cutoff here: external rotators should test at 60% or more of internal-rotation strength on a handheld dynamometer, and a ratio below that is treated as an injury-risk flag on the throwing shoulder. It\'s targeted enough that generic pressing and pulling volume won\'t reliably fix it — the external rotators need to be the direct target.'
     },
-    transfer: {
+    'velocity-gap': {
+      accent: 'var(--violet)',
+      eyebrow: 'Driveline logic: predicted vs. actual velocity',
+      title: 'Attack: whichever side of the model is behind',
+      focus: [
+        'Mound or pulldown velocity below what the force-plate model predicts → prioritize throwing and skill work over more lifting; the physical qualities are already ahead of the output',
+        'Mound velocity above what the model predicts → prioritize strength and power development; the throwing skill is outrunning the physical profile feeding it'
+      ],
+      avoid: [
+        'Adding more lifting to an athlete whose physical numbers already predict a higher velocity than they\'re throwing',
+        'Chasing more throwing volume on an athlete whose mound velocity already exceeds what their physical profile predicts, instead of building the qualities underneath it'
+      ],
+      why: 'Driveline built a fastball-velocity prediction model off four force-plate metrics — squat jump peak power, CMJ RSI-mod, hop-test RSI, and IMTP Net Peak Force — that explains about 54% of velocity variance with roughly ±2.7 mph of error. The gap between what that model predicts and what an athlete actually throws is itself information: undershooting it points at the mound, overshooting it points at the weight room.'
+    },
+    'jump-myth': {
       accent: 'var(--red)',
-      eyebrow: 'Limiter: kinetic-chain sequencing',
-      title: 'Attack: rotational power transfer',
-      focus: ['Rotational med ball throws and scoops, sequenced from the ground up', 'Cable or band chops emphasizing hip-to-shoulder separation', 'Video review of sequencing timing alongside the throw testing'],
-      avoid: ['More lower-body strength or jump work — the force is already there', 'Treating it as a strength gap when the jump numbers say otherwise'],
-      why: 'Strong jump and strength numbers next to a weak rotational throw is a transfer gap, not a production gap — the lower body is making force that isn\'t making it up the chain into rotation. This is a coordination and sequencing problem, and it responds to rotational, ground-up training far more than to adding more raw lower-body strength that the athlete already has.'
+      eyebrow: 'Driveline logic: vertical jump doesn\'t drive velocity',
+      title: 'Attack: force production across all three planes, not more vertical jump',
+      focus: [
+        'Frontal- and transverse-plane strength work — lateral and rotational loading — rather than another block of squats and vertical jump training',
+        'Keep vertical jump as one data point inside the CMJ battery, not a training target on its own'
+      ],
+      avoid: [
+        'Adding jump-height chasing to a velocity program because higher-level players tend to jump higher',
+        'Assuming more sagittal-plane barbell work — squat, deadlift, vertical jump — will move a number it wasn\'t shown to move'
+      ],
+      why: 'Driveline tested this directly across 29 athletes and found close to zero relationship between vertical jump force relative to bodyweight and throwing velocity — r² of 0.022 against pulldown velocity and 0.014 against mound velocity on Trackman. Their explanation is planes of motion: vertical jump is a sagittal-plane test, while pitching happens mostly in the frontal and transverse planes. Better players jumping higher and throwing harder is a correlation across levels, not evidence that jump training caused the velocity — so the attack for a velocity-limited athlete is multi-planar force production, not a taller vertical jump.'
     }
   };
 
@@ -785,7 +845,7 @@
       render(btn.dataset.case);
     });
   });
-  render('force');
+  render('bucket');
 
   var marker = document.getElementById('marker');
   var playBtn = document.getElementById('playBtn');
