@@ -10,6 +10,7 @@ Strength and conditioning coach with a background in sport science and biomechan
 |---|---|
 | [Force-Time Playbook](strength-conditioning-battery-explainer/) | An interactive guide to five force plate tests and how results can guide training. Thresholds are credited to Driveline Baseball's published articles. Built with help from Claude. |
 | [Master's capstone](school-biomechanics/capstone-pitching-velocity.pdf) | The Relationship Between Force Production, Hip Angular Velocity, and Pitching Velocity in Professional Pitchers. Compares high- and low-velocity pitchers using motion capture and force plates. |
+| [Pro baseball jump analysis](pro-baseball-jump-analysis/) | Python notebooks that track weekly jump tests for professional baseball players and compare jump height with fastball velocity. Runs on simulated data. |
 | [School biomechanics labs](school-biomechanics/) | Graduate lab reports on soccer kicking, barefoot vs shod running, and jumping, using motion capture, force plates and EMG. |
 
 ## Tools

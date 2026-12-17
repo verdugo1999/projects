@@ -1,0 +1,323 @@
+Pitcher,Date,name,Value
+Pitcher1,03/04/2024,Jump Height (Imp-Mom),44.048
+Pitcher1,03/04/2024,Peak Power / BM,53.492
+Pitcher1,03/04/2024,RSI-modified (Imp-Mom),53.413
+Pitcher1,03/04/2024,Eccentric Braking RFD / BM,86.259
+Pitcher1,03/04/2024,Countermovement Depth,-44.386
+Pitcher1,03/04/2024,Contraction Time,0.755
+Pitcher1,03/04/2024,Bodyweight in Kilograms,94.732
+Pitcher1,03/13/2024,Jump Height (Imp-Mom),45.86
+Pitcher1,03/13/2024,Peak Power / BM,56.834
+Pitcher1,03/13/2024,RSI-modified (Imp-Mom),56.165
+Pitcher1,03/13/2024,Eccentric Braking RFD / BM,84.051
+Pitcher1,03/13/2024,Countermovement Depth,-41.23
+Pitcher1,03/13/2024,Contraction Time,0.822
+Pitcher1,03/13/2024,Bodyweight in Kilograms,95.097
+Pitcher1,03/22/2024,Jump Height (Imp-Mom),45.628
+Pitcher1,03/22/2024,Peak Power / BM,56.412
+Pitcher1,03/22/2024,RSI-modified (Imp-Mom),58.555
+Pitcher1,03/22/2024,Eccentric Braking RFD / BM,88.344
+Pitcher1,03/22/2024,Countermovement Depth,-43.627
+Pitcher1,03/22/2024,Contraction Time,0.81
+Pitcher1,03/22/2024,Bodyweight in Kilograms,95.045
+Pitcher1,03/31/2024,Jump Height (Imp-Mom),43.155
+Pitcher1,03/31/2024,Peak Power / BM,55.372
+Pitcher1,03/31/2024,RSI-modified (Imp-Mom),51.818
+Pitcher1,03/31/2024,Eccentric Braking RFD / BM,84.707
+Pitcher1,03/31/2024,Countermovement Depth,-43.676
+Pitcher1,03/31/2024,Contraction Time,0.748
+Pitcher1,03/31/2024,Bodyweight in Kilograms,95.347
+Pitcher1,04/09/2024,Jump Height (Imp-Mom),43.409
+Pitcher1,04/09/2024,Peak Power / BM,55.068
+Pitcher1,04/09/2024,RSI-modified (Imp-Mom),53.165
+Pitcher1,04/09/2024,Eccentric Braking RFD / BM,101.085
+Pitcher1,04/09/2024,Countermovement Depth,-40.356
+Pitcher1,04/09/2024,Contraction Time,0.819
+Pitcher1,04/09/2024,Bodyweight in Kilograms,95.381
+Pitcher1,04/18/2024,Jump Height (Imp-Mom),43.044
+Pitcher1,04/18/2024,Peak Power / BM,55.191
+Pitcher1,04/18/2024,RSI-modified (Imp-Mom),51.703
+Pitcher1,04/18/2024,Eccentric Braking RFD / BM,94.911
+Pitcher1,04/18/2024,Countermovement Depth,-40.794
+Pitcher1,04/18/2024,Contraction Time,0.747
+Pitcher1,04/18/2024,Bodyweight in Kilograms,95.574
+Pitcher1,04/27/2024,Jump Height (Imp-Mom),44.537
+Pitcher1,04/27/2024,Peak Power / BM,55.122
+Pitcher1,04/27/2024,RSI-modified (Imp-Mom),57.247
+Pitcher1,04/27/2024,Eccentric Braking RFD / BM,86.488
+Pitcher1,04/27/2024,Countermovement Depth,-42.036
+Pitcher1,04/27/2024,Contraction Time,0.81
+Pitcher1,04/27/2024,Bodyweight in Kilograms,95.634
+Pitcher1,05/06/2024,Jump Height (Imp-Mom),43.617
+Pitcher1,05/06/2024,Peak Power / BM,55.249
+Pitcher1,05/06/2024,RSI-modified (Imp-Mom),54.723
+Pitcher1,05/06/2024,Eccentric Braking RFD / BM,93.94
+Pitcher1,05/06/2024,Countermovement Depth,-43.044
+Pitcher1,05/06/2024,Contraction Time,0.833
+Pitcher1,05/06/2024,Bodyweight in Kilograms,95.228
+Pitcher1,05/15/2024,Jump Height (Imp-Mom),44.698
+Pitcher1,05/15/2024,Peak Power / BM,55.276
+Pitcher1,05/15/2024,RSI-modified (Imp-Mom),57.16
+Pitcher1,05/15/2024,Eccentric Braking RFD / BM,100.078
+Pitcher1,05/15/2024,Countermovement Depth,-38.418
+Pitcher1,05/15/2024,Contraction Time,0.753
+Pitcher1,05/15/2024,Bodyweight in Kilograms,95.903
+Pitcher1,05/24/2024,Jump Height (Imp-Mom),41.022
+Pitcher1,05/24/2024,Peak Power / BM,53.586
+Pitcher1,05/24/2024,RSI-modified (Imp-Mom),52.595
+Pitcher1,05/24/2024,Eccentric Braking RFD / BM,81.947
+Pitcher1,05/24/2024,Countermovement Depth,-39.486
+Pitcher1,05/24/2024,Contraction Time,0.762
+Pitcher1,05/24/2024,Bodyweight in Kilograms,102.824
+Pitcher1,06/02/2024,Jump Height (Imp-Mom),45.758
+Pitcher1,06/02/2024,Peak Power / BM,57.097
+Pitcher1,06/02/2024,RSI-modified (Imp-Mom),53.681
+Pitcher1,06/02/2024,Eccentric Braking RFD / BM,87.58
+Pitcher1,06/02/2024,Countermovement Depth,-44.618
+Pitcher1,06/02/2024,Contraction Time,0.807
+Pitcher1,06/02/2024,Bodyweight in Kilograms,96.053
+Pitcher1,06/11/2024,Jump Height (Imp-Mom),43.387
+Pitcher1,06/11/2024,Peak Power / BM,56.251
+Pitcher1,06/11/2024,RSI-modified (Imp-Mom),51.328
+Pitcher1,06/11/2024,Eccentric Braking RFD / BM,85.4
+Pitcher1,06/11/2024,Countermovement Depth,-40.593
+Pitcher1,06/11/2024,Contraction Time,0.847
+Pitcher1,06/11/2024,Bodyweight in Kilograms,96.514
+Pitcher1,06/20/2024,Jump Height (Imp-Mom),44.431
+Pitcher1,06/20/2024,Peak Power / BM,54.662
+Pitcher1,06/20/2024,RSI-modified (Imp-Mom),56.411
+Pitcher1,06/20/2024,Eccentric Braking RFD / BM,89.867
+Pitcher1,06/20/2024,Countermovement Depth,-42.407
+Pitcher1,06/20/2024,Contraction Time,0.778
+Pitcher1,06/20/2024,Bodyweight in Kilograms,96.16
+Pitcher1,06/29/2024,Jump Height (Imp-Mom),43.244
+Pitcher1,06/29/2024,Peak Power / BM,54.792
+Pitcher1,06/29/2024,RSI-modified (Imp-Mom),54.65
+Pitcher1,06/29/2024,Eccentric Braking RFD / BM,88.226
+Pitcher1,06/29/2024,Countermovement Depth,-44.57
+Pitcher1,06/29/2024,Contraction Time,0.785
+Pitcher1,06/29/2024,Bodyweight in Kilograms,96.229
+Pitcher1,07/08/2024,Jump Height (Imp-Mom),42.861
+Pitcher1,07/08/2024,Peak Power / BM,54.164
+Pitcher1,07/08/2024,RSI-modified (Imp-Mom),51.666
+Pitcher1,07/08/2024,Eccentric Braking RFD / BM,100.676
+Pitcher1,07/08/2024,Countermovement Depth,-40.939
+Pitcher1,07/08/2024,Contraction Time,0.863
+Pitcher1,07/08/2024,Bodyweight in Kilograms,96.639
+Pitcher1,07/17/2024,Jump Height (Imp-Mom),43.996
+Pitcher1,07/17/2024,Peak Power / BM,54.629
+Pitcher1,07/17/2024,RSI-modified (Imp-Mom),52.66
+Pitcher1,07/17/2024,Eccentric Braking RFD / BM,100.591
+Pitcher1,07/17/2024,Countermovement Depth,-36.861
+Pitcher1,07/17/2024,Contraction Time,0.775
+Pitcher1,07/17/2024,Bodyweight in Kilograms,96.264
+Pitcher1,07/26/2024,Jump Height (Imp-Mom),44.459
+Pitcher1,07/26/2024,Peak Power / BM,55.752
+Pitcher1,07/26/2024,RSI-modified (Imp-Mom),54.329
+Pitcher1,07/26/2024,Eccentric Braking RFD / BM,87.836
+Pitcher1,07/26/2024,Countermovement Depth,-42.7
+Pitcher1,07/26/2024,Contraction Time,0.806
+Pitcher1,07/26/2024,Bodyweight in Kilograms,96.063
+Pitcher1,08/04/2024,Jump Height (Imp-Mom),42.977
+Pitcher1,08/04/2024,Peak Power / BM,54.404
+Pitcher1,08/04/2024,RSI-modified (Imp-Mom),56.595
+Pitcher1,08/04/2024,Eccentric Braking RFD / BM,86.641
+Pitcher1,08/04/2024,Countermovement Depth,-41.344
+Pitcher1,08/04/2024,Contraction Time,0.736
+Pitcher1,08/04/2024,Bodyweight in Kilograms,96.842
+Pitcher1,08/13/2024,Jump Height (Imp-Mom),43.003
+Pitcher1,08/13/2024,Peak Power / BM,55.039
+Pitcher1,08/13/2024,RSI-modified (Imp-Mom),53.636
+Pitcher1,08/13/2024,Eccentric Braking RFD / BM,94.639
+Pitcher1,08/13/2024,Countermovement Depth,-40.915
+Pitcher1,08/13/2024,Contraction Time,0.84
+Pitcher1,08/13/2024,Bodyweight in Kilograms,95.907
+Pitcher1,08/22/2024,Jump Height (Imp-Mom),44.134
+Pitcher1,08/22/2024,Peak Power / BM,55.894
+Pitcher1,08/22/2024,RSI-modified (Imp-Mom),55.599
+Pitcher1,08/22/2024,Eccentric Braking RFD / BM,84.414
+Pitcher1,08/22/2024,Countermovement Depth,-43.463
+Pitcher1,08/22/2024,Contraction Time,0.785
+Pitcher1,08/22/2024,Bodyweight in Kilograms,96.894
+Pitcher1,08/31/2024,Jump Height (Imp-Mom),41.912
+Pitcher1,08/31/2024,Peak Power / BM,53.309
+Pitcher1,08/31/2024,RSI-modified (Imp-Mom),53.77
+Pitcher1,08/31/2024,Eccentric Braking RFD / BM,92.013
+Pitcher1,08/31/2024,Countermovement Depth,-42.678
+Pitcher1,08/31/2024,Contraction Time,0.742
+Pitcher1,08/31/2024,Bodyweight in Kilograms,96.2
+Pitcher1,09/09/2024,Jump Height (Imp-Mom),40.967
+Pitcher1,09/09/2024,Peak Power / BM,53.36
+Pitcher1,09/09/2024,RSI-modified (Imp-Mom),55.352
+Pitcher1,09/09/2024,Eccentric Braking RFD / BM,94.623
+Pitcher1,09/09/2024,Countermovement Depth,-43.287
+Pitcher1,09/09/2024,Contraction Time,0.778
+Pitcher1,09/09/2024,Bodyweight in Kilograms,96.706
+Pitcher1,09/18/2024,Jump Height (Imp-Mom),43.596
+Pitcher1,09/18/2024,Peak Power / BM,55.363
+Pitcher1,09/18/2024,RSI-modified (Imp-Mom),59.137
+Pitcher1,09/18/2024,Eccentric Braking RFD / BM,107.036
+Pitcher1,09/18/2024,Countermovement Depth,-43.636
+Pitcher1,09/18/2024,Contraction Time,0.812
+Pitcher1,09/18/2024,Bodyweight in Kilograms,97.622
+Pitcher2,03/04/2024,Jump Height (Imp-Mom),42.091
+Pitcher2,03/04/2024,Peak Power / BM,55.649
+Pitcher2,03/04/2024,RSI-modified (Imp-Mom),54.067
+Pitcher2,03/04/2024,Eccentric Braking RFD / BM,82.312
+Pitcher2,03/04/2024,Countermovement Depth,-45.798
+Pitcher2,03/04/2024,Contraction Time,0.865
+Pitcher2,03/04/2024,Bodyweight in Kilograms,101.395
+Pitcher2,03/13/2024,Jump Height (Imp-Mom),42.068
+Pitcher2,03/13/2024,Peak Power / BM,55.84
+Pitcher2,03/13/2024,RSI-modified (Imp-Mom),58.283
+Pitcher2,03/13/2024,Eccentric Braking RFD / BM,89.108
+Pitcher2,03/13/2024,Countermovement Depth,-40.953
+Pitcher2,03/13/2024,Contraction Time,0.76
+Pitcher2,03/13/2024,Bodyweight in Kilograms,102.033
+Pitcher2,03/22/2024,Jump Height (Imp-Mom),42.397
+Pitcher2,03/22/2024,Peak Power / BM,55.515
+Pitcher2,03/22/2024,RSI-modified (Imp-Mom),57.479
+Pitcher2,03/22/2024,Eccentric Braking RFD / BM,91.523
+Pitcher2,03/22/2024,Countermovement Depth,-44.753
+Pitcher2,03/22/2024,Contraction Time,0.745
+Pitcher2,03/22/2024,Bodyweight in Kilograms,102.26
+Pitcher2,03/31/2024,Jump Height (Imp-Mom),41.57
+Pitcher2,03/31/2024,Peak Power / BM,55.939
+Pitcher2,03/31/2024,RSI-modified (Imp-Mom),56.747
+Pitcher2,03/31/2024,Eccentric Braking RFD / BM,93.292
+Pitcher2,03/31/2024,Countermovement Depth,-46.022
+Pitcher2,03/31/2024,Contraction Time,0.72
+Pitcher2,03/31/2024,Bodyweight in Kilograms,101.864
+Pitcher2,04/09/2024,Jump Height (Imp-Mom),38.641
+Pitcher2,04/09/2024,Peak Power / BM,53.324
+Pitcher2,04/09/2024,RSI-modified (Imp-Mom),52.307
+Pitcher2,04/09/2024,Eccentric Braking RFD / BM,92.888
+Pitcher2,04/09/2024,Countermovement Depth,-42.33
+Pitcher2,04/09/2024,Contraction Time,0.765
+Pitcher2,04/09/2024,Bodyweight in Kilograms,102.108
+Pitcher2,04/18/2024,Jump Height (Imp-Mom),39.716
+Pitcher2,04/18/2024,Peak Power / BM,54.348
+Pitcher2,04/18/2024,RSI-modified (Imp-Mom),54.706
+Pitcher2,04/18/2024,Eccentric Braking RFD / BM,89.441
+Pitcher2,04/18/2024,Countermovement Depth,-37.457
+Pitcher2,04/18/2024,Contraction Time,0.792
+Pitcher2,04/18/2024,Bodyweight in Kilograms,102.094
+Pitcher2,04/27/2024,Jump Height (Imp-Mom),41.513
+Pitcher2,04/27/2024,Peak Power / BM,54.513
+Pitcher2,04/27/2024,RSI-modified (Imp-Mom),55.51
+Pitcher2,04/27/2024,Eccentric Braking RFD / BM,94.216
+Pitcher2,04/27/2024,Countermovement Depth,-40.861
+Pitcher2,04/27/2024,Contraction Time,0.795
+Pitcher2,04/27/2024,Bodyweight in Kilograms,102.582
+Pitcher2,05/06/2024,Jump Height (Imp-Mom),38.879
+Pitcher2,05/06/2024,Peak Power / BM,53.773
+Pitcher2,05/06/2024,RSI-modified (Imp-Mom),50.335
+Pitcher2,05/06/2024,Eccentric Braking RFD / BM,63.804
+Pitcher2,05/06/2024,Countermovement Depth,-37.378
+Pitcher2,05/06/2024,Contraction Time,0.825
+Pitcher2,05/06/2024,Bodyweight in Kilograms,102.78
+Pitcher2,05/15/2024,Jump Height (Imp-Mom),39.855
+Pitcher2,05/15/2024,Peak Power / BM,52.923
+Pitcher2,05/15/2024,RSI-modified (Imp-Mom),52.511
+Pitcher2,05/15/2024,Eccentric Braking RFD / BM,100.847
+Pitcher2,05/15/2024,Countermovement Depth,-47.576
+Pitcher2,05/15/2024,Contraction Time,0.79
+Pitcher2,05/15/2024,Bodyweight in Kilograms,102.687
+Pitcher2,05/24/2024,Jump Height (Imp-Mom),40.208
+Pitcher2,05/24/2024,Peak Power / BM,54.639
+Pitcher2,05/24/2024,RSI-modified (Imp-Mom),57.005
+Pitcher2,05/24/2024,Eccentric Braking RFD / BM,88.95
+Pitcher2,05/24/2024,Countermovement Depth,-37.213
+Pitcher2,05/24/2024,Contraction Time,0.769
+Pitcher2,05/24/2024,Bodyweight in Kilograms,110.366
+Pitcher2,06/02/2024,Jump Height (Imp-Mom),41.517
+Pitcher2,06/02/2024,Peak Power / BM,55.53
+Pitcher2,06/02/2024,RSI-modified (Imp-Mom),59.607
+Pitcher2,06/02/2024,Eccentric Braking RFD / BM,89.553
+Pitcher2,06/02/2024,Countermovement Depth,-39.902
+Pitcher2,06/02/2024,Contraction Time,0.784
+Pitcher2,06/02/2024,Bodyweight in Kilograms,102.342
+Pitcher2,06/11/2024,Jump Height (Imp-Mom),41.165
+Pitcher2,06/11/2024,Peak Power / BM,56.219
+Pitcher2,06/11/2024,RSI-modified (Imp-Mom),59.713
+Pitcher2,06/11/2024,Eccentric Braking RFD / BM,102.265
+Pitcher2,06/11/2024,Countermovement Depth,-42.877
+Pitcher2,06/11/2024,Contraction Time,0.765
+Pitcher2,06/11/2024,Bodyweight in Kilograms,102.502
+Pitcher2,06/20/2024,Jump Height (Imp-Mom),40.452
+Pitcher2,06/20/2024,Peak Power / BM,54.491
+Pitcher2,06/20/2024,RSI-modified (Imp-Mom),57.26
+Pitcher2,06/20/2024,Eccentric Braking RFD / BM,94.073
+Pitcher2,06/20/2024,Countermovement Depth,-44.869
+Pitcher2,06/20/2024,Contraction Time,0.806
+Pitcher2,06/20/2024,Bodyweight in Kilograms,102.597
+Pitcher2,06/29/2024,Jump Height (Imp-Mom),38.781
+Pitcher2,06/29/2024,Peak Power / BM,53.741
+Pitcher2,06/29/2024,RSI-modified (Imp-Mom),54.746
+Pitcher2,06/29/2024,Eccentric Braking RFD / BM,88.385
+Pitcher2,06/29/2024,Countermovement Depth,-40.813
+Pitcher2,06/29/2024,Contraction Time,0.804
+Pitcher2,06/29/2024,Bodyweight in Kilograms,103.16
+Pitcher2,07/08/2024,Jump Height (Imp-Mom),40.17
+Pitcher2,07/08/2024,Peak Power / BM,53.95
+Pitcher2,07/08/2024,RSI-modified (Imp-Mom),56.906
+Pitcher2,07/08/2024,Eccentric Braking RFD / BM,89.031
+Pitcher2,07/08/2024,Countermovement Depth,-46.23
+Pitcher2,07/08/2024,Contraction Time,0.815
+Pitcher2,07/08/2024,Bodyweight in Kilograms,103.332
+Pitcher2,07/17/2024,Jump Height (Imp-Mom),39.476
+Pitcher2,07/17/2024,Peak Power / BM,54.827
+Pitcher2,07/17/2024,RSI-modified (Imp-Mom),55.326
+Pitcher2,07/17/2024,Eccentric Braking RFD / BM,89.234
+Pitcher2,07/17/2024,Countermovement Depth,-41.577
+Pitcher2,07/17/2024,Contraction Time,0.8
+Pitcher2,07/17/2024,Bodyweight in Kilograms,103.225
+Pitcher2,07/26/2024,Jump Height (Imp-Mom),38.358
+Pitcher2,07/26/2024,Peak Power / BM,51.98
+Pitcher2,07/26/2024,RSI-modified (Imp-Mom),58.508
+Pitcher2,07/26/2024,Eccentric Braking RFD / BM,77.37
+Pitcher2,07/26/2024,Countermovement Depth,-42.683
+Pitcher2,07/26/2024,Contraction Time,0.82
+Pitcher2,07/26/2024,Bodyweight in Kilograms,103.24
+Pitcher2,08/04/2024,Jump Height (Imp-Mom),40.333
+Pitcher2,08/04/2024,Peak Power / BM,55.054
+Pitcher2,08/04/2024,RSI-modified (Imp-Mom),58.184
+Pitcher2,08/04/2024,Eccentric Braking RFD / BM,100.107
+Pitcher2,08/04/2024,Countermovement Depth,-41.405
+Pitcher2,08/04/2024,Contraction Time,0.887
+Pitcher2,08/04/2024,Bodyweight in Kilograms,103.66
+Pitcher2,08/13/2024,Jump Height (Imp-Mom),38.972
+Pitcher2,08/13/2024,Peak Power / BM,53.965
+Pitcher2,08/13/2024,RSI-modified (Imp-Mom),54.888
+Pitcher2,08/13/2024,Eccentric Braking RFD / BM,85.639
+Pitcher2,08/13/2024,Countermovement Depth,-41.425
+Pitcher2,08/13/2024,Contraction Time,0.844
+Pitcher2,08/13/2024,Bodyweight in Kilograms,103.191
+Pitcher2,08/22/2024,Jump Height (Imp-Mom),37.069
+Pitcher2,08/22/2024,Peak Power / BM,52.073
+Pitcher2,08/22/2024,RSI-modified (Imp-Mom),55.558
+Pitcher2,08/22/2024,Eccentric Braking RFD / BM,94.352
+Pitcher2,08/22/2024,Countermovement Depth,-38.084
+Pitcher2,08/22/2024,Contraction Time,0.831
+Pitcher2,08/22/2024,Bodyweight in Kilograms,103.401
+Pitcher2,08/31/2024,Jump Height (Imp-Mom),39.748
+Pitcher2,08/31/2024,Peak Power / BM,53.985
+Pitcher2,08/31/2024,RSI-modified (Imp-Mom),56.966
+Pitcher2,08/31/2024,Eccentric Braking RFD / BM,88.598
+Pitcher2,08/31/2024,Countermovement Depth,-44.73
+Pitcher2,08/31/2024,Contraction Time,0.8
+Pitcher2,08/31/2024,Bodyweight in Kilograms,103.866
+Pitcher2,09/09/2024,Jump Height (Imp-Mom),37.465
+Pitcher2,09/09/2024,Peak Power / BM,52.693
+Pitcher2,09/09/2024,RSI-modified (Imp-Mom),53.851
+Pitcher2,09/09/2024,Eccentric Braking RFD / BM,103.521
+Pitcher2,09/09/2024,Countermovement Depth,-40.607
+Pitcher2,09/09/2024,Contraction Time,0.828
+Pitcher2,09/09/2024,Bodyweight in Kilograms,103.793
+Pitcher2,09/18/2024,Jump Height (Imp-Mom),38.501
+Pitcher2,09/18/2024,Peak Power / BM,52.683
+Pitcher2,09/18/2024,RSI-modified (Imp-Mom),55.162
+Pitcher2,09/18/2024,Eccentric Braking RFD / BM,91.953
+Pitcher2,09/18/2024,Countermovement Depth,-42.691
+Pitcher2,09/18/2024,Contraction Time,0.794
+Pitcher2,09/18/2024,Bodyweight in Kilograms,103.708
