@@ -6,33 +6,34 @@ Former professional pitcher, former High Performance Coach at Driveline Baseball
 
 [Connect with me on LinkedIn](https://www.linkedin.com/in/daniel-alex-verdugo-273711188/)
 
-## Projects
+## Quick links
 
-Tap a picture or title to open the project.
+| Open this | What it is |
+|---|---|
+| **[Performance science report](pro-baseball-jump-analysis/performance-science-report.pdf)** | Jump testing, GPS and pitch velocity for pro baseball players (sample data) |
+| **[Weekly GPS report](weekly-gps-report/README.md)** | One player's week, with what to tell the coach (sample data) |
+| **[Master's capstone](capstone/capstone-pitching-velocity.pdf)** | What separates high-velocity professional pitchers |
+| **[Force-Time Playbook](force-plate-playbook/force-time-playbook.pdf)** | Plain-language guide to five force plate tests |
+| **[Jump analysis code](pro-baseball-jump-analysis/README.md)** | Python notebooks with graphs (sample data) |
+| **[Biomechanics labs](biomechanics-labs/README.md)** | Soccer kicking, barefoot vs shod running, and jumping |
 
-### [1. Master's capstone: what separates high-velocity pitchers](capstone/)
+## A closer look
 
-[![Bar chart of ground reaction force in low- and high-velocity pitchers](images/capstone.png)](capstone/)
+### Weekly GPS report
 
-How force production and hip angular velocity relate to fastball velocity in professional pitchers. [Read the paper (PDF)](capstone/capstone-pitching-velocity.pdf)
+[<img src="weekly-gps-report/gps-week.png" width="600" alt="Charts of high-speed running, sprint distance and top speed by day, simulated data">](weekly-gps-report/README.md)
 
-### [2. Pro baseball jump analysis](pro-baseball-jump-analysis/)
+### Pro baseball jump analysis
 
-[![Heatmap of weekly jump height by player, simulated data](images/jump-analysis.png)](pro-baseball-jump-analysis/)
+[<img src="images/jump-analysis.png" width="600" alt="Heatmap of weekly jump height by player, simulated data">](pro-baseball-jump-analysis/README.md)
 
-Python code that tracks weekly jump tests and compares jump height with fastball velocity. Uses simulated data. [Read the report (PDF)](pro-baseball-jump-analysis/performance-science-report.pdf) · [Weekly monitoring](pro-baseball-jump-analysis/weekly-jump-monitoring.ipynb) · [Jump vs velocity](pro-baseball-jump-analysis/jump-vs-velocity.ipynb)
+### Master's capstone
 
-### [3. Force-Time Playbook](force-plate-playbook/)
+[<img src="images/capstone.png" width="600" alt="Bar chart of ground reaction force in low- and high-velocity pitchers">](capstone/README.md)
 
-[![Front page of the Force-Time Playbook](images/playbook.png)](force-plate-playbook/)
+### Force-Time Playbook
 
-A plain-language guide to five force plate tests and how the results can guide training. [Read the guide (PDF)](force-plate-playbook/force-time-playbook.pdf)
-
-### [4. Biomechanics labs](biomechanics-labs/)
-
-[![Box plots comparing two types of soccer kick](images/labs.png)](biomechanics-labs/)
-
-Graduate labs using motion capture, force plates and EMG. [Soccer kicking](biomechanics-labs/lab-soccer-kicking.pdf) · [Barefoot vs shod running](biomechanics-labs/lab-barefoot-vs-shod-running.pdf) · [Jump analysis](biomechanics-labs/lab-jump-analysis.pdf)
+[<img src="images/playbook.png" width="600" alt="Front page of the Force-Time Playbook">](force-plate-playbook/README.md)
 
 ## Tools
 
