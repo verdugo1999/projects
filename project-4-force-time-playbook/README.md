@@ -11,3 +11,5 @@ A plain-language guide to five force plate tests for baseball athletes: the isom
 Thresholds are credited to Driveline Baseball's published articles. This is an independent page, built with help from Claude.
 
 [Back to all projects](../README.md)
+
+[Next: Project 5](../project-5-soccer-kicking/README.md)

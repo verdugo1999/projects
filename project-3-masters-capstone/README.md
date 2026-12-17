@@ -13,3 +13,5 @@ Compares high- and low-velocity professional pitchers using motion capture, forc
 **Tools:** motion capture, force plates, TrackMan, Visual3D, R
 
 [Back to all projects](../README.md)
+
+[Next: Project 4](../project-4-force-time-playbook/README.md)
