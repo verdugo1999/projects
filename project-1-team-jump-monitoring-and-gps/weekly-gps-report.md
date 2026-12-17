@@ -1,12 +1,12 @@
-# Weekly GPS report
+# Project 1: Weekly GPS report
 
-[Back to all projects](../README.md)
+[Back to Project 1](README.md) · [All projects](../README.md)
 
 **In short:** a normal, well-structured week for one position player. No changes needed.
 
 *Sample report by Alex Verdugo, M.S. The player and all numbers are simulated.*
 
-![Bar chart of high-speed running and sprint distance, and line chart of top speed, by day](gps-week.png)
+![Bar chart of high-speed running and sprint distance, and line chart of top speed, by day](images/gps-week.png)
 
 ## The week
 
@@ -35,4 +35,4 @@ The work was spread out sensibly. Tuesday and Friday were the hardest days, and 
 - Session lengths and what each practice included
 - Weekly jump results, to see whether heavy weeks line up with lower jumps
 
-This is also section 2 of the [full performance science report (PDF)](../pro-baseball-jump-analysis/performance-science-report.pdf).
+This is also section 2 of the [full Project 1 report (PDF)](project-1-report.pdf).

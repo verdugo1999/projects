@@ -1,4 +1,4 @@
-# Master's capstone
+# Project 3: Master's Capstone
 
 **The Relationship Between Force Production, Hip Angular Velocity, and Pitching Velocity in Professional Pitchers**
 

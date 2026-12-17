@@ -1,4 +1,4 @@
-# Force-Time Playbook
+# Project 4: Force-Time Playbook
 
 A plain-language guide to five force plate tests for baseball athletes: the isometric mid-thigh pull, countermovement jump, squat jump, hop test and plyo push-up.
 

@@ -1,4 +1,4 @@
-# Biomechanics labs
+# Project 5: Biomechanics Labs
 
 Graduate work by Alex Verdugo, M.S. Kinesiology (Sport Performance & Biomechanics), Point Loma Nazarene University.
 
