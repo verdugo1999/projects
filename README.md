@@ -1,3 +1,5 @@
+![Alex Verdugo, M.S. Strength and conditioning coach. Sport science and biomechanics for baseball.](images/cover.png)
+
 # Alex Verdugo, M.S.
 
 **Strength and conditioning coach with a background in sport science and biomechanics for baseball.**
