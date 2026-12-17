@@ -9,7 +9,7 @@ Strength and conditioning coach with a background in sport science and biomechan
 | Project | What it is |
 |---|---|
 | [Force-Time Playbook](strength-conditioning-battery-explainer/) | An interactive guide to five force plate tests and how results can guide training. Thresholds are credited to Driveline Baseball's published articles. Built with help from Claude. |
-| [School biomechanics labs](school-biomechanics/) | Graduate lab reports on soccer kicking, barefoot vs shod running, and jumping, using motion capture, force plates and EMG. |
+| [School biomechanics labs](school-biomechanics/) | Graduate lab reports on soccer kicking, barefoot vs shod running, and jumping, using motion capture, force plates and EMG, plus papers on weighted ball training and strength testing. |
 
 ## Research
 
