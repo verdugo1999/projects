@@ -2,6 +2,10 @@
 
 Python code by Alex Verdugo, M.S., for turning force plate jump tests into something a coach can use.
 
+### [Read the report (PDF)](performance-science-report.pdf)
+
+The report turns the notebook results into findings and recommendations for a coaching staff.
+
 | Notebook | What it does |
 |---|---|
 | [Weekly jump monitoring](weekly-jump-monitoring.ipynb) | Compares each player's weekly jump height, peak power and RSI-modified with his own average. Makes team heatmaps, a weekly team trend and a panel for each player. |

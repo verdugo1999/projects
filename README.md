@@ -20,7 +20,7 @@ How force production and hip angular velocity relate to fastball velocity in pro
 
 [![Heatmap of weekly jump height by player, simulated data](images/jump-analysis.png)](pro-baseball-jump-analysis/)
 
-Python code that tracks weekly jump tests and compares jump height with fastball velocity. Uses simulated data. [Weekly monitoring](pro-baseball-jump-analysis/weekly-jump-monitoring.ipynb) · [Jump vs velocity](pro-baseball-jump-analysis/jump-vs-velocity.ipynb)
+Python code that tracks weekly jump tests and compares jump height with fastball velocity. Uses simulated data. [Read the report (PDF)](pro-baseball-jump-analysis/performance-science-report.pdf) · [Weekly monitoring](pro-baseball-jump-analysis/weekly-jump-monitoring.ipynb) · [Jump vs velocity](pro-baseball-jump-analysis/jump-vs-velocity.ipynb)
 
 ### [3. Force-Time Playbook](force-plate-playbook/)
 
