@@ -1,6 +1,6 @@
 # Alex Verdugo, M.S.
 
-Sport science and biomechanics for baseball. Former professional pitcher, former High Performance Coach at Driveline Baseball, and M.S. in Kinesiology (Sport Performance & Biomechanics) from Point Loma Nazarene University.
+Strength and conditioning coach with a background in sport science and biomechanics for baseball. Former professional pitcher, former High Performance Coach at Driveline Baseball, and M.S. in Kinesiology (Sport Performance & Biomechanics) from Point Loma Nazarene University.
 
 [LinkedIn](https://www.linkedin.com/in/daniel-alex-verdugo-273711188/)
 
