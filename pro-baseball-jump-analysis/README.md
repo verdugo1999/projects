@@ -14,3 +14,5 @@ Python code by Alex Verdugo, M.S., for turning force plate jump tests into somet
 ![Pitcher timeline of velocity, jump height and body weight, simulated data](images/pitcher-timeline.png)
 
 **Tools:** Python, pandas, NumPy, SciPy, matplotlib
+
+[Back to all projects](../README.md)

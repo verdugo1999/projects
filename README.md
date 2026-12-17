@@ -1,18 +1,43 @@
 # Alex Verdugo, M.S.
 
-Strength and conditioning coach with a background in sport science and biomechanics for baseball. Former professional pitcher, former High Performance Coach at Driveline Baseball, and M.S. in Kinesiology (Sport Performance & Biomechanics) from Point Loma Nazarene University.
+**Strength and conditioning coach with a background in sport science and biomechanics for baseball.**
 
-[LinkedIn](https://www.linkedin.com/in/daniel-alex-verdugo-273711188/)
+Former professional pitcher, former High Performance Coach at Driveline Baseball, and M.S. in Kinesiology (Sport Performance & Biomechanics) from Point Loma Nazarene University.
+
+[Connect with me on LinkedIn](https://www.linkedin.com/in/daniel-alex-verdugo-273711188/)
 
 ## Projects
 
-| Project | What it is |
-|---|---|
-| [Force-Time Playbook](strength-conditioning-battery-explainer/) | An interactive guide to five force plate tests and how results can guide training. Thresholds are credited to Driveline Baseball's published articles. Built with help from Claude. |
-| [Master's capstone](school-biomechanics/capstone-pitching-velocity.pdf) | The Relationship Between Force Production, Hip Angular Velocity, and Pitching Velocity in Professional Pitchers. Compares high- and low-velocity pitchers using motion capture and force plates. |
-| [Pro baseball jump analysis](pro-baseball-jump-analysis/) | Python notebooks that track weekly jump tests for professional baseball players and compare jump height with fastball velocity. Runs on simulated data. |
-| [School biomechanics labs](school-biomechanics/) | Graduate lab reports on soccer kicking, barefoot vs shod running, and jumping, using motion capture, force plates and EMG. |
+Tap a picture or title to open the project.
+
+### [1. Master's capstone: what separates high-velocity pitchers](capstone/)
+
+[![Bar chart of ground reaction force in low- and high-velocity pitchers](images/capstone.png)](capstone/)
+
+How force production and hip angular velocity relate to fastball velocity in professional pitchers. [Read the paper (PDF)](capstone/capstone-pitching-velocity.pdf)
+
+### [2. Pro baseball jump analysis](pro-baseball-jump-analysis/)
+
+[![Heatmap of weekly jump height by player, simulated data](images/jump-analysis.png)](pro-baseball-jump-analysis/)
+
+Python code that tracks weekly jump tests and compares jump height with fastball velocity. Uses simulated data. [Weekly monitoring](pro-baseball-jump-analysis/weekly-jump-monitoring.ipynb) · [Jump vs velocity](pro-baseball-jump-analysis/jump-vs-velocity.ipynb)
+
+### [3. Force-Time Playbook](force-plate-playbook/)
+
+[![Front page of the Force-Time Playbook](images/playbook.png)](force-plate-playbook/)
+
+A plain-language guide to five force plate tests and how the results can guide training. [Read the guide (PDF)](force-plate-playbook/force-time-playbook.pdf)
+
+### [4. Biomechanics labs](biomechanics-labs/)
+
+[![Box plots comparing two types of soccer kick](images/labs.png)](biomechanics-labs/)
+
+Graduate labs using motion capture, force plates and EMG. [Soccer kicking](biomechanics-labs/lab-soccer-kicking.pdf) · [Barefoot vs shod running](biomechanics-labs/lab-barefoot-vs-shod-running.pdf) · [Jump analysis](biomechanics-labs/lab-jump-analysis.pdf)
 
 ## Tools
 
-Python, R, Visual3D, Qualisys, force plates (VALD, AMTI), EMG, TrackMan
+| Area | Tools |
+|---|---|
+| Testing | Force plates (VALD, AMTI), EMG, TrackMan |
+| Motion capture | Qualisys, Visual3D |
+| Analysis | Python, R |
